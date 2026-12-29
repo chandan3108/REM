@@ -9,9 +9,13 @@
 \else
 \usepackage[T1]{fontenc}
 \fi
-\usepackage{amsmath,booktabs,url}
+\usepackage{amsmath,booktabs,url,graphicx}
 \title{Should the Assistant Still Wait?\\Testing Preference Memory When Defaults Change}
 \author{\IEEEauthorblockN{Chandan N.}\IEEEauthorblockA{Department of Computer Science and Engineering\\PES University, Bengaluru, India}}
+\setlength{\textfloatsep}{7pt}
+\setlength{\dbltextfloatsep}{8pt}
+\setlength{\intextsep}{6pt}
+\linespread{0.966}
 \begin{document}
 \maketitle
 
@@ -24,11 +28,11 @@ REM began with a design question. If a player asks for faster hints, should REM 
 
 In \emph{Until the Last Train}, two people recreate their first date at a station caf\'e. They find their cups and mix drinks. REM waits for an attempt in both activities. The player can make that delay permanent for drinks or let drinks follow the usual setting. Both choices look identical until the player asks for immediate help (Fig.~1).
 
-\textit{From the game to a test.} An early pilot showed why this matters. Two prompts passed the same number of initial tests but very different saved records. Which differences would a player notice? We constructed pairs that require the same initial actions and different responses to a later edit. Checking the original activity as well catches unintended exceptions.
+In our pilot, two prompts passed equally many initial tests but stored different rules. We paired conversations that require identical actions at first and different responses after a default change.
 
 \textit{Two questions.} Does a language model store which settings should change together? If the correct instructions are already stored, can a reader find the newest one after the records move? We test these stages separately. 
 
-The offline game illustrates the rule the player confirms. Its journal replays recorded predictions and runs the small readers locally. No player choices enter the results.
+The offline game illustrates the rule the player confirms. Its journal (Fig.~\ref{screens}) replays recorded predictions and runs the small readers locally. No player choices enter the results.
 \begin{figure}[!ht]\centering\footnotesize
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcc@{}}\toprule
 Secret Order rule & Before & After\\\midrule
@@ -37,6 +41,12 @@ Always wait & Wait / Wait & Wait / Instant\\
 \bottomrule\end{tabular*}
 \caption{Expected hints in Secret Order and Cup Hunt, in that order. The same distinction applies to endgames and regular chess in the recorded experiment.}
 \end{figure}
+\begin{figure*}[!t]\centering
+\includegraphics[width=.328\textwidth]{remss-walk.jpg}\hfill
+\includegraphics[width=.328\textwidth]{remss-talk.jpg}\hfill
+\includegraphics[width=.328\textwidth]{remss-journal.jpg}
+\caption{The player explores the caf\'e (left) and meets REM at the counter (center). The journal (right) shows a separate replay of scripted conversations. With the original prompt, the model passed all 32 checks before the preference change but only four afterward.}\label{screens}
+\end{figure*}
 \section{Related Work and Scope}
 LoCoMo tests what an agent remembers across many sessions \cite{locomo}. PrefEval evaluates preference following over extended interactions \cite{ref1}. LongMemEval includes knowledge updates and abstention in long-term conversational memory \cite{ref2}. BenchPreS focuses on selective use of preferences across contexts \cite{ref3}. These tasks already motivate testing when a memory applies.
 
@@ -44,7 +54,7 @@ MemPABench tests interaction preferences across changing contexts and separates 
 
 Two paired evaluations are particularly close. PairPref keeps a preference and request fixed while varying whether the situation calls for applying the preference \cite{pair}. DC-Bench changes earlier information while holding the task and current observation fixed. It requires correct decisions in both histories \cite{dc}.
 
-REM deliberately starts with actions that \emph{cannot} distinguish the two instructions. We vary the dependency expressed in the history and apply the same edit to both records. Only the destination should diverge. The return should agree and change in both histories (Fig.~1). This is a specific test of preference inheritance. Paired scoring, contextual memory and preference updates all have precedents.
+In REM, the initial actions conceal whether one activity inherits the default. After the same edit, the two histories must diverge on that activity and agree on the other (Fig.~1).
 \section{How the Edit Exposes a Hidden Rule}
 A record contains a shared default $g$, source exception $s$, destination exception $d$ and a one-turn destination choice $o$. Each field takes one of three values, wait, instant or unset. Let $F$ select the first specified argument, returning unset if all are empty. In the demo, Cup Hunt is the source and Secret Order the destination. The controller lists the destination action first.
 
@@ -203,7 +213,7 @@ A deterministic latest-matching-timestamp lookup solves this task directly and s
 \section{Limitations and Conclusion}
 The game uses authored dialogue, keyword suggestions and a confirmed rule. The experiment tests one hosted model on short scripted histories. Code applies the edit, so the results cannot establish whether the model would understand a conversational update. We measured neither player outcomes nor device latency. A next step is to collect independent requests and ask players to predict hint timing before revealing the rule.
 
-The retrieval task assumes known activity IDs and distinct times. Equation (5) applies to six records. Neither experiment measures end-to-end reliability. The practical test is to change what matters and preserve what does not. After a default edit, check both the exception and the other activity. After moving records, check that the answer stays fixed until a newer instruction supersedes it.
+Retrieval assumes known activity IDs and distinct times. Equation (5) covers six records. We test storage and retrieval separately. A reliable system must both preserve exceptions across edits and select the latest instruction regardless of row order.
 
 \begin{thebibliography}{13}
 \bibitem{locomo} A. Maharana et al., ``Evaluating very long-term conversational memory of LLM agents,'' \emph{Proc. ACL}, 2024, doi: 10.18653/v1/2024.acl-long.747.

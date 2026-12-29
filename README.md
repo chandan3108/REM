@@ -35,7 +35,7 @@ The story follows the rule you confirm. The journal replays saved Qwen predictio
 | [index.html](index.html) | Demo entry point. To play offline, download the repository, extract it and open this file. |
 | [app/](app/) | Browser code, styles, dialogue and four rendered paper pages |
 | [art/](art/) | Café backgrounds, portraits and character sprites |
-| [paper/](paper/) | LaTeX source, [related work](paper/Research-position.md) and the screenshot above |
+| [paper/](paper/) | LaTeX source, [related work](paper/Research-position.md) and screenshots used in the paper and README |
 | [research/](research/) | [Reproduction instructions](research/README.md) and [offline verifier](research/verify.py) |
 | [research/evaluation/](research/evaluation/) | [Conversation pairs and predictions](research/evaluation/twins/), [retrieval results and controls](research/evaluation/probes/), pilot data and scoring tables |
 | [research/scripts/](research/scripts/) | Python experiments, game source, build scripts and checks |
