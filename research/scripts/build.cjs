@@ -12,7 +12,7 @@ const out=ts.transpileModule(src.replace('export type','type'),{reportDiagnostic
 if(out.diagnostics.length)throw Error(JSON.stringify(out.diagnostics));
 code+='/* '+read(nm+'three/LICENSE')+' */\nconst THREE=(function(exports){'+read(nm+'three/build/three.cjs')+';return exports})({});\n'
 code+=out.outputText;new (require('node:vm').Script)(code);
-const pages=[0,1,2,3].map(i=>'app/page-'+i+'.png'),pdf='REM-Preference-Memory.pdf'
+const pages=[0,1,2,3,4].map(i=>'app/page-'+i+'.png'),pdf='REM-Preference-Memory.pdf'
 const css=read('scripts/story.css')
 const pageStart='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>REM · Until the Last Train · Preference memory</title>'
 const body='</head><body><div id="root"></div>'

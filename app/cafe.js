@@ -1,5 +1,5 @@
 const art={"cafe":"art/cafe.png","player":"art/player.png","rem":"art/rem.png","faces":"art/faces.png","table":"art/table.png","bar":"art/bar.png"};
-const paperPages=["app/page-0.png","app/page-1.png","app/page-2.png","app/page-3.png"],paperPDF="REM-Preference-Memory.pdf";
+const paperPages=["app/page-0.png","app/page-1.png","app/page-2.png","app/page-3.png","app/page-4.png"],paperPDF="REM-Preference-Memory.pdf";
 /* MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.

@@ -42,10 +42,10 @@ Always wait & Wait / Wait & Wait / Instant\\
 \caption{Expected hints in Secret Order and Cup Hunt, in that order. The same distinction applies to endgames and regular chess in the recorded experiment.}
 \end{figure}
 \begin{figure*}[!t]\centering
-\includegraphics[width=.328\textwidth]{remss-talk.jpg}\hfill
-\includegraphics[width=.328\textwidth]{remss-cup.jpg}\hfill
-\includegraphics[width=.328\textwidth]{remss-journal.jpg}
-\caption{The player meets REM (left). In Cup Hunt (center), REM waits for the player to spot the reversed moon before offering a hint. The journal (right) shows a separate replay of scripted conversations. With the original prompt, the model passed all 32 checks before the preference change but only four afterward.}\label{screens}
+\includegraphics[width=.62\textwidth]{remss-cup.jpg}\\[4pt]
+\includegraphics[width=.493\textwidth]{remss-talk.jpg}\hfill
+\includegraphics[width=.493\textwidth]{remss-journal.jpg}
+\caption{In Cup Hunt (top), the player looks for the reversed moon. REM waits for a first attempt before offering a hint. Below, REM greets the player (left) and the journal shows results from separate scripted conversations (right). With the original prompt, the model passed all 32 checks before the preference change but only four afterward.}\label{screens}
 \end{figure*}
 \section{Related Work and Scope}
 LoCoMo tests what an agent remembers across many sessions \cite{locomo}. PrefEval evaluates preference following over extended interactions \cite{ref1}. LongMemEval includes knowledge updates and abstention in long-term conversational memory \cite{ref2}. BenchPreS focuses on selective use of preferences across contexts \cite{ref3}. These tasks already motivate testing when a memory applies.
@@ -215,6 +215,7 @@ The game uses authored dialogue, keyword suggestions and a confirmed rule. The e
 
 Retrieval assumes known activity IDs and distinct times. Equation (5) covers six records. We test storage and retrieval separately. A reliable system must both preserve exceptions across edits and select the latest instruction regardless of row order.
 
+\IEEEtriggeratref{4}
 \begin{thebibliography}{13}
 \bibitem{locomo} A. Maharana et al., ``Evaluating very long-term conversational memory of LLM agents,'' \emph{Proc. ACL}, 2024, doi: 10.18653/v1/2024.acl-long.747.
 \bibitem{ref1} S. Zhao et al., ``Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs,'' \emph{ICLR}, 2025, arXiv:2502.09597.

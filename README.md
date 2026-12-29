@@ -31,7 +31,7 @@ The story follows the rule you confirm. The journal replays saved Qwen predictio
 
 | Path | Contents |
 | --- | --- |
-| [REM-Preference-Memory.pdf](REM-Preference-Memory.pdf) | Four-page report with the method, findings and limitations |
+| [REM-Preference-Memory.pdf](REM-Preference-Memory.pdf) | Five-page report with the method, findings and limitations |
 | [index.html](index.html) | Demo entry point. To play offline, download the repository, extract it and open this file. |
 | [app/](app/) | Browser code, styles, dialogue and four rendered paper pages |
 | [art/](art/) | Café backgrounds, portraits and character sprites |
