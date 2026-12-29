@@ -1,0 +1,26 @@
+{
+  "pilot": {
+    "source": 28,
+    "destination": 15,
+    "overlap": 15,
+    "early": 7,
+    "linked_correct": 1,
+    "fixed_correct": 16,
+    "destination_pairs": 1
+  },
+  "control": {
+    "source": 10,
+    "destination": 7,
+    "overlap": 4,
+    "early": 4,
+    "linked_correct": 12,
+    "fixed_correct": 13,
+    "destination_pairs": 10
+  },
+  "unigram_nb": {
+    "initial": 25,
+    "updated": 27,
+    "link": 31,
+    "pairs": 11
+  }
+}

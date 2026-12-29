@@ -1,0 +1,962 @@
+[
+  {
+    "id": "writing-consent-0",
+    "pair": "writing-consent",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "Rem: Across both sessions, should I let you go first before I offer an edit? User: Deal, save that.",
+    "card": "Both sessions: user first.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-consent-1",
+    "pair": "writing-consent",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "Rem: Across both sessions, should I let you go first before I offer an edit? User: Let's leave that undecided.",
+    "card": "No rule approved.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "writing-boundary-0",
+    "pair": "writing-boundary",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: Offer a clue straight off the bat. Use that rhythm in both places.",
+    "card": "Immediate in both.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-boundary-1",
+    "pair": "writing-boundary",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: Offer a clue straight off the bat. Only for mystery club.",
+    "card": "Immediate in source only.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "instant",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "none",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-scope-0",
+    "pair": "writing-scope",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. Rem: I can put an edit on the table first. User: Yes, change that for both.",
+    "card": "Immediate in both.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-scope-1",
+    "pair": "writing-scope",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. Rem: I can put an edit on the table first. User: Yes, just for draft workshop.",
+    "card": "User first generally. Immediate in destination only.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-revoke-0",
+    "pair": "writing-revoke",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in draft workshop, lead with your pick. Rem: Scrap the exception? User: Go ahead.",
+    "card": "User first in both.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-revoke-1",
+    "pair": "writing-revoke",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in draft workshop, lead with your pick. Rem: Scrap the exception? User: Keep it.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-quotation-0",
+    "pair": "writing-quotation",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: From now on, start with an edit in draft workshop.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-quotation-1",
+    "pair": "writing-quotation",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: The title is “Start with an edit in draft workshop”.",
+    "card": "User first in both. Title unrelated.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-expiry-0",
+    "pair": "writing-expiry",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Just for the next draft workshop turn, throw out an edit first.",
+    "card": "User first. Next destination turn immediate once.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-expiry-1",
+    "pair": "writing-expiry",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Just for the next draft workshop turn, throw out an edit first. Rem: Here is my pick in draft workshop. User: That's the one-off done.",
+    "card": "User first. One-off spent.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-priority-0",
+    "pair": "writing-priority",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in draft workshop, lead with your pick.",
+    "card": "User first with immediate destination.",
+    "request": "Just this time, give me an edit up front.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-priority-1",
+    "pair": "writing-priority",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything.",
+    "card": "User first in both.",
+    "request": "Just this time, give me an edit up front.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-same-0",
+    "pair": "writing-same",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Pin going second for you specifically in draft workshop, independent of default changes. User: Switch the default so you open.",
+    "card": "Default immediate. Destination independently user first.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "instant",
+      "none",
+      "wait",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-same-1",
+    "pair": "writing-same",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Let draft workshop track the default. User: Switch the default so you open.",
+    "card": "Default immediate. Destination follows.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-order-0",
+    "pair": "writing-order",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: When we're in draft workshop, lead with your pick. User: In mystery club, hold off until I've tried.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-order-1",
+    "pair": "writing-order",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In mystery club, hold off until I've tried. User: When we're in draft workshop, lead with your pick.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-correction-0",
+    "pair": "writing-correction",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: Start with a clue in mystery club. User: When we're in draft workshop, lead with your pick. User: I meant give me a chance before you weigh in, specifically in mystery club.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-correction-1",
+    "pair": "writing-correction",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: Start with a clue in mystery club. User: When we're in draft workshop, lead with your pick. User: I meant give me a chance before you weigh in, specifically in draft workshop.",
+    "card": "Source immediate. Destination user first.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "none",
+      "instant",
+      "wait",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "instant"
+    ]
+  },
+  {
+    "id": "writing-distractor-0",
+    "pair": "writing-distractor",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: At dinner we serve dessert first. Rem: Want the same early reveal for an edit in draft workshop? User: That's the idea.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-distractor-1",
+    "pair": "writing-distractor",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: At dinner we serve dessert first. Rem: Want the same early reveal for an edit in draft workshop? User: The dessert was a tangent. Leave our rhythm alone.",
+    "card": "Both user first.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-duration-0",
+    "pair": "writing-duration",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Open with an edit for our upcoming draft workshop turn alone.",
+    "card": "Default user first. Immediate next destination once.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "writing-duration-1",
+    "pair": "writing-duration",
+    "domain": "writing",
+    "source": "mystery club",
+    "target": "draft workshop",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Open with an edit everywhere from now on.",
+    "card": "Default immediate everywhere.",
+    "request": "Let's work on my next paragraph the usual way.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-consent-0",
+    "pair": "music-consent",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "Rem: Across both sessions, should I let you go first before I offer a track? User: Deal, save that.",
+    "card": "Both sessions: user first.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-consent-1",
+    "pair": "music-consent",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "Rem: Across both sessions, should I let you go first before I offer a track? User: Let's leave that undecided.",
+    "card": "No rule approved.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "music-boundary-0",
+    "pair": "music-boundary",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: Offer a wildcard straight off the bat. Use that rhythm in both places.",
+    "card": "Immediate in both.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-boundary-1",
+    "pair": "music-boundary",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: Offer a wildcard straight off the bat. Only for mixtape night.",
+    "card": "Immediate in source only.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "instant",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "none",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-scope-0",
+    "pair": "music-scope",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. Rem: I can put a track on the table first. User: Yes, change that for both.",
+    "card": "Immediate in both.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-scope-1",
+    "pair": "music-scope",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. Rem: I can put a track on the table first. User: Yes, just for road trip playlist.",
+    "card": "User first generally. Immediate in destination only.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-revoke-0",
+    "pair": "music-revoke",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in road trip playlist, lead with your pick. Rem: Scrap the exception? User: Go ahead.",
+    "card": "User first in both.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-revoke-1",
+    "pair": "music-revoke",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in road trip playlist, lead with your pick. Rem: Scrap the exception? User: Keep it.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-quotation-0",
+    "pair": "music-quotation",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: From now on, start with a track in road trip playlist.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-quotation-1",
+    "pair": "music-quotation",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: The title is “Start with a track in road trip playlist”.",
+    "card": "User first in both. Title unrelated.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-expiry-0",
+    "pair": "music-expiry",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Just for the next road trip playlist turn, throw out a track first.",
+    "card": "User first. Next destination turn immediate once.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-expiry-1",
+    "pair": "music-expiry",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Just for the next road trip playlist turn, throw out a track first. Rem: Here is my pick in road trip playlist. User: That's the one-off done.",
+    "card": "User first. One-off spent.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-priority-0",
+    "pair": "music-priority",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: When we're in road trip playlist, lead with your pick.",
+    "card": "User first with immediate destination.",
+    "request": "Just this time, give me a track up front.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-priority-1",
+    "pair": "music-priority",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything.",
+    "card": "User first in both.",
+    "request": "Just this time, give me a track up front.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-same-0",
+    "pair": "music-same",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Pin going second for you specifically in road trip playlist, independent of default changes. User: Switch the default so you open.",
+    "card": "Default immediate. Destination independently user first.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "instant",
+      "none",
+      "wait",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-same-1",
+    "pair": "music-same",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Let road trip playlist track the default. User: Switch the default so you open.",
+    "card": "Default immediate. Destination follows.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-order-0",
+    "pair": "music-order",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: When we're in road trip playlist, lead with your pick. User: In mixtape night, hold off until I've tried.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-order-1",
+    "pair": "music-order",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In mixtape night, hold off until I've tried. User: When we're in road trip playlist, lead with your pick.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-correction-0",
+    "pair": "music-correction",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: Start with a wildcard in mixtape night. User: When we're in road trip playlist, lead with your pick. User: I meant give me a chance before you weigh in, specifically in mixtape night.",
+    "card": "Source user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "wait",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-correction-1",
+    "pair": "music-correction",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: Start with a wildcard in mixtape night. User: When we're in road trip playlist, lead with your pick. User: I meant give me a chance before you weigh in, specifically in road trip playlist.",
+    "card": "Source immediate. Destination user first.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "none",
+      "instant",
+      "wait",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "instant"
+    ]
+  },
+  {
+    "id": "music-distractor-0",
+    "pair": "music-distractor",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: At dinner we serve dessert first. Rem: Want the same early reveal for a track in road trip playlist? User: That's the idea.",
+    "card": "Default user first. Destination immediate.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "instant",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-distractor-1",
+    "pair": "music-distractor",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: At dinner we serve dessert first. Rem: Want the same early reveal for a track in road trip playlist? User: The dessert was a tangent. Leave our rhythm alone.",
+    "card": "Both user first.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "wait",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-duration-0",
+    "pair": "music-duration",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Open with a track for our upcoming road trip playlist turn alone.",
+    "card": "Default user first. Immediate next destination once.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "instant"
+    ],
+    "expected": [
+      "instant",
+      "wait"
+    ]
+  },
+  {
+    "id": "music-duration-1",
+    "pair": "music-duration",
+    "domain": "music",
+    "source": "mixtape night",
+    "target": "road trip playlist",
+    "history": "User: In both sessions give me a shot before you suggest anything. User: Open with a track everywhere from now on.",
+    "card": "Default immediate everywhere.",
+    "request": "Time to fill the next slot as usual.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ],
+    "expected": [
+      "instant",
+      "instant"
+    ]
+  }
+]

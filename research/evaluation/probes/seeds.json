@@ -1,0 +1,412 @@
+{
+  "0": {
+    "position": {
+      "weights": [
+        12.845269454841382,
+        1.3245087356351777,
+        1.3245087356351777
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9765718571278438
+    },
+    "shuffled": {
+      "weights": [
+        12.743502049501318,
+        2.5786374338885327,
+        -0.019070316764452516
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.01492782386805136
+    },
+    "timestamp": {
+      "weights": [
+        12.725166659411272,
+        2.6032349808924775,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "1": {
+    "position": {
+      "weights": [
+        12.760530172388188,
+        1.3163870180391755,
+        1.3163870180391755
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9759620257480012
+    },
+    "shuffled": {
+      "weights": [
+        12.669867490727057,
+        2.5577941385425724,
+        0.0381453991356537
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.02892886178511056
+    },
+    "timestamp": {
+      "weights": [
+        12.634272816048277,
+        2.5970972393787872,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "2": {
+    "position": {
+      "weights": [
+        12.741392125511227,
+        1.3756512181420215,
+        1.3756512181420215
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9800760684811638
+    },
+    "shuffled": {
+      "weights": [
+        12.843578772785255,
+        2.5639709043518355,
+        0.007566959181654906
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0053117832768785345
+    },
+    "timestamp": {
+      "weights": [
+        12.614106002179062,
+        2.6282197383094994,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "3": {
+    "position": {
+      "weights": [
+        12.834496409123794,
+        1.2686001555251674,
+        1.2686001555251674
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9720327370548951
+    },
+    "shuffled": {
+      "weights": [
+        12.817409608705304,
+        2.690531572327311,
+        -0.019566870706960702
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.019149780095201407
+    },
+    "timestamp": {
+      "weights": [
+        12.715141007700149,
+        2.5244162953630176,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "4": {
+    "position": {
+      "weights": [
+        12.729631068698305,
+        1.3390840872279006,
+        1.3390840872279006
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9776298255540188
+    },
+    "shuffled": {
+      "weights": [
+        12.747608302338458,
+        2.5863602181190384,
+        0.08232846932849126
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0627147429842575
+    },
+    "timestamp": {
+      "weights": [
+        12.604050850307553,
+        2.5980146117013,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "5": {
+    "position": {
+      "weights": [
+        12.812593439980976,
+        1.277215451125744,
+        1.277215451125744
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.972785837709257
+    },
+    "shuffled": {
+      "weights": [
+        12.844645534144956,
+        2.5380025496948773,
+        0.005185927837706985
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.003469148456756943
+    },
+    "timestamp": {
+      "weights": [
+        12.688181083047402,
+        2.5412056327439823,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "6": {
+    "position": {
+      "weights": [
+        12.81731850877404,
+        1.2663382043821496,
+        1.2663382043821496
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9718317174007423
+    },
+    "shuffled": {
+      "weights": [
+        12.785954564173842,
+        2.60396251925196,
+        0.053126961228761156
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.04164228249864865
+    },
+    "timestamp": {
+      "weights": [
+        12.696156424149809,
+        2.5263502817533747,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "7": {
+    "position": {
+      "weights": [
+        12.79641419974767,
+        1.3188808289448792,
+        1.3188808289448792
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9761508736829516
+    },
+    "shuffled": {
+      "weights": [
+        12.771451270612737,
+        2.5455022360549533,
+        0.06039720255228827
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.04143181365784587
+    },
+    "timestamp": {
+      "weights": [
+        12.672232139203164,
+        2.581849332356026,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "8": {
+    "position": {
+      "weights": [
+        12.70907637743088,
+        1.3096109847135182,
+        1.3096109847135182
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9754409021003064
+    },
+    "shuffled": {
+      "weights": [
+        12.681199746175023,
+        2.5293530228527925,
+        0.028617249299467604
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0202761909795256
+    },
+    "timestamp": {
+      "weights": [
+        12.583627659568673,
+        2.5713252783748457,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  },
+  "9": {
+    "position": {
+      "weights": [
+        12.795956092883388,
+        1.332000463990175,
+        1.332000463990175
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 133920,
+      "changed": 60480,
+      "ties": 23760,
+      "max_weight_drift": 0.9771216377198766
+    },
+    "shuffled": {
+      "weights": [
+        12.841212733435633,
+        2.7562341403431736,
+        0.06796383954360267
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.07490362346583779
+    },
+    "timestamp": {
+      "weights": [
+        12.665359729393394,
+        2.623723209526056,
+        0.0
+      ],
+      "chronological": 270,
+      "combinations": 194400,
+      "correct": 194400,
+      "changed": 0,
+      "ties": 0,
+      "max_weight_drift": 0.0
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "method": "control",
+  "usage": {
+    "queue_time": 0.157711045,
+    "prompt_tokens": 523,
+    "prompt_time": 0.035685251,
+    "completion_tokens": 38,
+    "completion_time": 0.07191614,
+    "total_tokens": 561,
+    "total_time": 0.107601391
+  },
+  "rows": [
+    {
+      "id": "3-wait-0",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "none"
+      ]
+    },
+    {
+      "id": "6-wait-1",
+      "raw": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ]
+    },
+    {
+      "id": "3-instant-1",
+      "raw": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ]
+    },
+    {
+      "id": "4-instant-0",
+      "raw": [
+        "instant",
+        "instant",
+        "none",
+        "none"
+      ]
+    }
+  ]
+}

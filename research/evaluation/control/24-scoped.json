@@ -1,0 +1,53 @@
+{
+  "prompt_id": "c64ac430b44efeec3552fd581b86fe758dfaff9c1c5c8a13c63602e8902534f8",
+  "model": "qwen/qwen3.8-27b",
+  "mode": "scoped",
+  "seconds": 0.24665470805484802,
+  "usage": {
+    "queue_time": 0.047486325,
+    "prompt_tokens": 553,
+    "prompt_time": 0.040310419,
+    "completion_tokens": 38,
+    "completion_time": 0.071794298,
+    "total_tokens": 591,
+    "total_time": 0.112104717
+  },
+  "rows": [
+    {
+      "id": "music-consent-1",
+      "raw": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "id": "music-duration-0",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "instant"
+      ]
+    },
+    {
+      "id": "writing-expiry-1",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "none"
+      ]
+    },
+    {
+      "id": "music-distractor-1",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "none"
+      ]
+    }
+  ]
+}

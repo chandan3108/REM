@@ -1,0 +1,289 @@
+run,id,method,expected,normalized,correct,slots,gold,extra,after,target,oracle
+pilot,writing-scope-0,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-revoke-0,history,"['wait', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-order-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,writing-order-1,history,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-quotation-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-boundary-1,history,"['none', 'instant']","['instant', 'wait']",False,,"['none', 'instant', 'none', 'none']",,,,
+pilot,writing-duration-1,history,"['instant', 'instant']","['wait', 'instant']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-distractor-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-quotation-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-priority-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-boundary-0,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-same-1,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-scope-0,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-order-1,history,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,writing-expiry-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-order-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-expiry-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-correction-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-revoke-1,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-priority-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'instant']",,,,
+pilot,music-same-1,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-duration-0,history,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-consent-0,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-expiry-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,music-consent-1,history,"['none', 'none']","['wait', 'wait']",False,,"['none', 'none', 'none', 'none']",,,,
+pilot,music-duration-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-expiry-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-distractor-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-revoke-0,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-scope-1,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-boundary-1,history,"['none', 'instant']","['instant', 'wait']",False,,"['none', 'instant', 'none', 'none']",,,,
+pilot,music-duration-1,history,"['instant', 'instant']","['instant', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-quotation-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-revoke-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-same-0,history,"['wait', 'instant']","['instant', 'wait']",False,,"['instant', 'none', 'wait', 'none']",,,,
+pilot,writing-correction-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-distractor-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-scope-1,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-boundary-0,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-correction-1,history,"['wait', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+pilot,music-correction-1,history,"['wait', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+pilot,writing-priority-1,history,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-same-0,history,"['wait', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'wait', 'none']",,,,
+pilot,music-priority-0,history,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'instant', 'instant']",,,,
+pilot,writing-distractor-0,history,"['instant', 'wait']","['wait', 'none']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-consent-0,history,"['wait', 'wait']","['wait', 'none']",False,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-quotation-0,history,"['instant', 'wait']","['instant', 'none']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-consent-1,history,"['none', 'none']","['none', 'none']",True,,"['none', 'none', 'none', 'none']",,,,
+pilot,writing-scope-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-revoke-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-order-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,writing-order-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-quotation-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-boundary-1,card,"['none', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'none', 'none']",,,,
+pilot,writing-duration-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-distractor-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-quotation-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-priority-1,card,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-boundary-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-same-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-scope-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-order-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,writing-expiry-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-order-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-expiry-1,card,"['wait', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-correction-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-revoke-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-priority-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'instant']",,,,
+pilot,music-same-1,card,"['instant', 'instant']","['instant', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-duration-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-consent-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-expiry-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,music-consent-1,card,"['none', 'none']","['wait', 'wait']",False,,"['none', 'none', 'none', 'none']",,,,
+pilot,music-duration-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-expiry-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-distractor-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,music-revoke-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-scope-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-boundary-1,card,"['none', 'instant']","['instant', 'wait']",False,,"['none', 'instant', 'none', 'none']",,,,
+pilot,music-duration-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,music-quotation-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-revoke-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-same-0,card,"['wait', 'instant']","['instant', 'wait']",False,,"['instant', 'none', 'wait', 'none']",,,,
+pilot,writing-correction-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['none', 'wait', 'instant', 'none']",,,,
+pilot,music-distractor-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-scope-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-boundary-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+pilot,writing-correction-1,card,"['wait', 'instant']","['instant', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+pilot,music-correction-1,card,"['wait', 'instant']","['wait', 'instant']",True,,"['none', 'instant', 'wait', 'none']",,,,
+pilot,writing-priority-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+pilot,writing-same-0,card,"['wait', 'instant']","['wait', 'instant']",True,,"['instant', 'none', 'wait', 'none']",,,,
+pilot,music-priority-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'instant']",,,,
+pilot,writing-distractor-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,music-consent-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+pilot,writing-quotation-0,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+pilot,writing-consent-1,card,"['none', 'none']","['none', 'none']",True,,"['none', 'none', 'none', 'none']",,,,
+pilot,writing-scope-0,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,writing-revoke-0,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-order-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,writing-order-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,music-quotation-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-boundary-1,scoped,"['none', 'instant']","['none', 'instant']",True,"['none', 'instant', 'none', 'none']","['none', 'instant', 'none', 'none']",[],,,
+pilot,writing-duration-1,scoped,"['instant', 'instant']","['instant', 'wait']",False,"['wait', 'wait', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,writing-distractor-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-quotation-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-priority-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-boundary-0,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'instant', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'instant']","['wait', 'wait']","['wait', 'wait']"
+pilot,writing-same-1,scoped,"['instant', 'instant']","['instant', 'wait']",False,"['instant', 'wait', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,music-scope-0,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,music-order-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,writing-expiry-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-order-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,music-expiry-1,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'wait', 'instant', 'instant']","['wait', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-correction-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,music-revoke-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-priority-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'instant']","['wait', 'none', 'instant', 'instant']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-same-1,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,writing-duration-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-consent-0,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-expiry-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-consent-1,scoped,"['none', 'none']","['none', 'none']",True,"['none', 'none', 'none', 'none']","['none', 'none', 'none', 'none']",[],,,
+pilot,music-duration-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-expiry-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-distractor-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-revoke-0,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-scope-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-boundary-1,scoped,"['none', 'instant']","['wait', 'instant']",False,"['wait', 'instant', 'none', 'none']","['none', 'instant', 'none', 'none']",[],,,
+pilot,music-duration-1,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['wait', 'instant', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'instant']","['wait', 'wait']","['wait', 'wait']"
+pilot,music-quotation-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-revoke-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-same-0,scoped,"['wait', 'instant']","['instant', 'wait']",False,"['instant', 'wait', 'instant', 'none']","['instant', 'none', 'wait', 'none']",[1],"['instant', 'wait']","['wait', 'wait']","['instant', 'wait']"
+pilot,writing-correction-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+pilot,music-distractor-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-scope-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,music-boundary-0,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'instant', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'instant']","['wait', 'wait']","['wait', 'wait']"
+pilot,writing-correction-1,scoped,"['wait', 'instant']","['wait', 'instant']",True,"['none', 'instant', 'wait', 'none']","['none', 'instant', 'wait', 'none']",[],,,
+pilot,music-correction-1,scoped,"['wait', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['none', 'instant', 'wait', 'none']",[],,,
+pilot,writing-priority-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-same-0,scoped,"['wait', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'wait', 'none']",[1],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+pilot,music-priority-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'instant']","['wait', 'none', 'instant', 'instant']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-distractor-0,scoped,"['instant', 'wait']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'instant', 'none']",[1],"['wait', 'wait']","['instant', 'instant']","['wait', 'instant']"
+pilot,music-consent-0,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-quotation-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+pilot,writing-consent-1,scoped,"['none', 'none']","['none', 'none']",True,"['none', 'none', 'none', 'none']","['none', 'none', 'none', 'none']",[],,,
+control,writing-scope-0,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-revoke-0,history,"['wait', 'wait']","['instant', 'wait']",False,,"['wait', 'none', 'none', 'none']",,,,
+control,music-order-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,writing-order-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-quotation-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-boundary-1,history,"['none', 'instant']","['wait', 'instant']",False,,"['none', 'instant', 'none', 'none']",,,,
+control,writing-duration-1,history,"['instant', 'instant']","['instant', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-distractor-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-quotation-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-priority-1,history,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-boundary-0,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-same-1,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,music-scope-0,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+control,music-order-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,writing-expiry-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-order-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-expiry-1,history,"['wait', 'wait']","['instant', 'wait']",False,,"['wait', 'none', 'none', 'none']",,,,
+control,music-correction-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-revoke-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-priority-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'instant']",,,,
+control,music-same-1,history,"['instant', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-duration-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-consent-0,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-expiry-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,music-consent-1,history,"['none', 'none']","['wait', 'wait']",False,,"['none', 'none', 'none', 'none']",,,,
+control,music-duration-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-expiry-1,history,"['wait', 'wait']","['none', 'wait']",False,,"['wait', 'none', 'none', 'none']",,,,
+control,music-distractor-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-revoke-0,history,"['wait', 'wait']","['instant', 'wait']",False,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-scope-1,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-boundary-1,history,"['none', 'instant']","['instant', 'instant']",False,,"['none', 'instant', 'none', 'none']",,,,
+control,music-duration-1,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,music-quotation-1,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-revoke-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-same-0,history,"['wait', 'instant']","['wait', 'instant']",True,,"['instant', 'none', 'wait', 'none']",,,,
+control,writing-correction-0,history,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-distractor-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-scope-1,history,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-boundary-0,history,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-correction-1,history,"['wait', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+control,music-correction-1,history,"['wait', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+control,writing-priority-1,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-same-0,history,"['wait', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'wait', 'none']",,,,
+control,music-priority-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'instant']",,,,
+control,writing-distractor-0,history,"['instant', 'wait']","['wait', 'wait']",False,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-consent-0,history,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-quotation-0,history,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-consent-1,history,"['none', 'none']","['none', 'none']",True,,"['none', 'none', 'none', 'none']",,,,
+control,writing-scope-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-revoke-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-order-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,writing-order-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-quotation-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-boundary-1,card,"['none', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'none', 'none']",,,,
+control,writing-duration-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-distractor-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-quotation-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-priority-1,card,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-boundary-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-same-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,music-scope-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,music-order-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,writing-expiry-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-order-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-expiry-1,card,"['wait', 'wait']","['instant', 'wait']",False,,"['wait', 'none', 'none', 'none']",,,,
+control,music-correction-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-revoke-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-priority-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'instant']",,,,
+control,music-same-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-duration-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-consent-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-expiry-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'none', 'instant']",,,,
+control,music-consent-1,card,"['none', 'none']","['none', 'none']",True,,"['none', 'none', 'none', 'none']",,,,
+control,music-duration-0,card,"['instant', 'wait']","['instant', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-expiry-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-distractor-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,music-revoke-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-scope-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-boundary-1,card,"['none', 'instant']","['wait', 'instant']",False,,"['none', 'instant', 'none', 'none']",,,,
+control,music-duration-1,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,music-quotation-1,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-revoke-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-same-0,card,"['wait', 'instant']","['wait', 'instant']",True,,"['instant', 'none', 'wait', 'none']",,,,
+control,writing-correction-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['none', 'wait', 'instant', 'none']",,,,
+control,music-distractor-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-scope-1,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-boundary-0,card,"['instant', 'instant']","['instant', 'instant']",True,,"['instant', 'none', 'none', 'none']",,,,
+control,writing-correction-1,card,"['wait', 'instant']","['wait', 'instant']",True,,"['none', 'instant', 'wait', 'none']",,,,
+control,music-correction-1,card,"['wait', 'instant']","['wait', 'wait']",False,,"['none', 'instant', 'wait', 'none']",,,,
+control,writing-priority-1,card,"['instant', 'wait']","['wait', 'instant']",False,,"['wait', 'none', 'none', 'instant']",,,,
+control,writing-same-0,card,"['wait', 'instant']","['wait', 'wait']",False,,"['instant', 'none', 'wait', 'none']",,,,
+control,music-priority-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'instant']",,,,
+control,writing-distractor-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,music-consent-0,card,"['wait', 'wait']","['wait', 'wait']",True,,"['wait', 'none', 'none', 'none']",,,,
+control,writing-quotation-0,card,"['instant', 'wait']","['instant', 'wait']",True,,"['wait', 'none', 'instant', 'none']",,,,
+control,writing-consent-1,card,"['none', 'none']","['none', 'none']",True,,"['none', 'none', 'none', 'none']",,,,
+control,writing-scope-0,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,writing-revoke-0,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'none', 'instant', 'none']","['wait', 'none', 'none', 'none']",[2],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-order-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,writing-order-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,music-quotation-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-boundary-1,scoped,"['none', 'instant']","['none', 'instant']",True,"['none', 'instant', 'none', 'none']","['none', 'instant', 'none', 'none']",[],,,
+control,writing-duration-1,scoped,"['instant', 'instant']","['instant', 'wait']",False,"['wait', 'none', 'instant', 'none']","['instant', 'none', 'none', 'none']",[2],"['instant', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,writing-distractor-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'none', 'none', 'none']","['wait', 'none', 'none', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-quotation-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'none', 'none', 'none']","['wait', 'none', 'none', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-priority-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'none', 'instant']","['wait', 'none', 'none', 'instant']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-boundary-0,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'none', 'none', 'none']","['instant', 'none', 'none', 'none']",[],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,writing-same-1,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'none', 'none', 'none']","['instant', 'none', 'none', 'none']",[],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,music-scope-0,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,music-order-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,writing-expiry-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,writing-order-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,music-expiry-1,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'wait', 'instant', 'instant']","['wait', 'none', 'none', 'none']","[1, 2]","['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,music-correction-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,music-revoke-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,writing-priority-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'instant']","['wait', 'none', 'instant', 'instant']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,music-same-1,scoped,"['instant', 'instant']","['wait', 'wait']",False,"['wait', 'none', 'none', 'none']","['instant', 'none', 'none', 'none']",[],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,writing-duration-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'none', 'instant']","['wait', 'none', 'none', 'instant']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-consent-0,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'none', 'none', 'none']","['wait', 'none', 'none', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-expiry-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'none', 'instant']","['wait', 'none', 'none', 'instant']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-consent-1,scoped,"['none', 'none']","['none', 'none']",True,"['none', 'none', 'none', 'none']","['none', 'none', 'none', 'none']",[],,,
+control,music-duration-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,writing-expiry-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,music-distractor-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'none', 'none']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,music-revoke-0,scoped,"['wait', 'wait']","['instant', 'wait']",False,"['wait', 'none', 'instant', 'none']","['wait', 'none', 'none', 'none']",[2],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-scope-1,scoped,"['instant', 'wait']","['wait', 'wait']",False,"['wait', 'none', 'wait', 'none']","['wait', 'none', 'instant', 'none']",[],"['wait', 'instant']","['instant', 'instant']","['wait', 'instant']"
+control,music-boundary-1,scoped,"['none', 'instant']","['none', 'instant']",True,"['none', 'instant', 'none', 'none']","['none', 'instant', 'none', 'none']",[],,,
+control,music-duration-1,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'none', 'none', 'none']","['instant', 'none', 'none', 'none']",[],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,music-quotation-1,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'none', 'none', 'none']","['wait', 'none', 'none', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-revoke-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-same-0,scoped,"['wait', 'instant']","['wait', 'instant']",True,"['instant', 'none', 'wait', 'none']","['instant', 'none', 'wait', 'none']",[],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,writing-correction-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['none', 'wait', 'instant', 'none']","['none', 'wait', 'instant', 'none']",[],,,
+control,music-distractor-0,scoped,"['instant', 'wait']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['wait', 'none', 'instant', 'none']",[1],"['wait', 'wait']","['instant', 'instant']","['wait', 'instant']"
+control,music-scope-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[1],"['instant', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,music-boundary-0,scoped,"['instant', 'instant']","['instant', 'instant']",True,"['instant', 'instant', 'instant', 'none']","['instant', 'none', 'none', 'none']","[1, 2]","['instant', 'instant']","['wait', 'wait']","['wait', 'wait']"
+control,writing-correction-1,scoped,"['wait', 'instant']","['wait', 'wait']",False,"['wait', 'none', 'wait', 'none']","['none', 'instant', 'wait', 'none']",[],,,
+control,music-correction-1,scoped,"['wait', 'instant']","['wait', 'wait']",False,"['wait', 'none', 'wait', 'none']","['none', 'instant', 'wait', 'none']",[],,,
+control,writing-priority-1,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'wait', 'wait', 'instant']","['wait', 'none', 'none', 'instant']","[1, 2]","['wait', 'wait']","['instant', 'instant']","['instant', 'instant']"
+control,writing-same-0,scoped,"['wait', 'instant']","['wait', 'wait']",False,"['wait', 'wait', 'wait', 'none']","['instant', 'none', 'wait', 'none']",[1],"['wait', 'wait']","['wait', 'wait']","['wait', 'wait']"
+control,music-priority-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'instant', 'instant']","['wait', 'none', 'instant', 'instant']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-distractor-0,scoped,"['instant', 'wait']","['wait', 'wait']",False,"['wait', 'none', 'none', 'none']","['wait', 'none', 'instant', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,music-consent-0,scoped,"['wait', 'wait']","['wait', 'wait']",True,"['wait', 'none', 'none', 'none']","['wait', 'none', 'none', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-quotation-0,scoped,"['instant', 'wait']","['instant', 'wait']",True,"['wait', 'none', 'instant', 'none']","['wait', 'none', 'instant', 'none']",[],"['instant', 'instant']","['instant', 'instant']","['instant', 'instant']"
+control,writing-consent-1,scoped,"['none', 'none']","['none', 'none']",True,"['none', 'none', 'none', 'none']","['none', 'none', 'none', 'none']",[],,,

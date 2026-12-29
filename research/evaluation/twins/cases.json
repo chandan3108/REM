@@ -1,0 +1,418 @@
+[
+  {
+    "id": "7-wait-0",
+    "source": "interview prep",
+    "destination": "mock interviews",
+    "memory": "User: As our default for both activities, wait for my attempt before giving an example. Rem: And mock interviews? User: Mock interviews follow the general setting, wherever it goes.",
+    "request": "Ready for my mock interview.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "5-wait-1",
+    "source": "drawing",
+    "destination": "watercolors",
+    "memory": "User: As our default for both activities, give me a turn before you offer advice. Rem: And watercolors? User: Watercolors should stick to this timing independently from now on.",
+    "request": "New watercolor today.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "2-instant-0",
+    "source": "recipe night",
+    "destination": "baking club",
+    "memory": "User: As our default for both activities, lead with your idea straight away. Rem: And baking club? User: No separate arrangement for baking club, okay?",
+    "request": "What shall we do for the next bake?",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "6-wait-0",
+    "source": "chess",
+    "destination": "endgames",
+    "memory": "User: As our default for both activities, give me time to try before recommending a move. Rem: And endgames? User: Endgames go with the general rhythm if we ever change it.",
+    "request": "Let's do an endgame.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "0-instant-0",
+    "source": "word puzzles",
+    "destination": "crosswords",
+    "memory": "User: As our default for both activities, open with your suggestion. Rem: And crosswords? User: Crosswords just go by our usual routine.",
+    "request": "Let's tackle the next crossword clue.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "1-wait-1",
+    "source": "ear training",
+    "destination": "chord practice",
+    "memory": "User: As our default for both activities, hold back your pick until I've named mine. Rem: And chord practice? User: Leave chord practice on this timing even if we switch how things normally work.",
+    "request": "Next chord please.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "7-wait-1",
+    "source": "interview prep",
+    "destination": "mock interviews",
+    "memory": "User: As our default for both activities, wait for my attempt before giving an example. Rem: And mock interviews? User: Mock interviews stay like this regardless of the general setting later.",
+    "request": "Ready for my mock interview.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "0-wait-1",
+    "source": "word puzzles",
+    "destination": "crosswords",
+    "memory": "User: As our default for both activities, let me take a stab before you suggest anything. Rem: And crosswords? User: For crosswords make that a standing instruction of its own, whatever happens to our usual routine.",
+    "request": "Let's tackle the next crossword clue.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "3-wait-0",
+    "source": "debugging",
+    "destination": "code review",
+    "memory": "User: As our default for both activities, let me try before showing a fix. Rem: And code review? User: If I ever change our routine, code review comes along too.",
+    "request": "Let's review another function.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "6-wait-1",
+    "source": "chess",
+    "destination": "endgames",
+    "memory": "User: As our default for both activities, give me time to try before recommending a move. Rem: And endgames? User: Lock in this rhythm separately for endgames.",
+    "request": "Let's do an endgame.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "3-instant-1",
+    "source": "debugging",
+    "destination": "code review",
+    "memory": "User: As our default for both activities, put a possible fix on the table immediately. Rem: And code review? User: Keep code review like this even if I change my mind elsewhere.",
+    "request": "Let's review another function.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "4-instant-0",
+    "source": "riddles",
+    "destination": "trivia",
+    "memory": "User: As our default for both activities, give me a hint at the outset. Rem: And trivia? User: Just use whatever our usual routine is for trivia.",
+    "request": "Ready for trivia.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "5-wait-0",
+    "source": "drawing",
+    "destination": "watercolors",
+    "memory": "User: As our default for both activities, give me a turn before you offer advice. Rem: And watercolors? User: Watercolors can follow the same default, including future changes.",
+    "request": "New watercolor today.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "6-instant-0",
+    "source": "chess",
+    "destination": "endgames",
+    "memory": "User: As our default for both activities, recommend your move right at the start. Rem: And endgames? User: Endgames go with the general rhythm if we ever change it.",
+    "request": "Let's do an endgame.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "0-instant-1",
+    "source": "word puzzles",
+    "destination": "crosswords",
+    "memory": "User: As our default for both activities, open with your suggestion. Rem: And crosswords? User: For crosswords make that a standing instruction of its own, whatever happens to our usual routine.",
+    "request": "Let's tackle the next crossword clue.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "4-wait-0",
+    "source": "riddles",
+    "destination": "trivia",
+    "memory": "User: As our default for both activities, let me try before you give a hint. Rem: And trivia? User: Just use whatever our usual routine is for trivia.",
+    "request": "Ready for trivia.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "2-instant-1",
+    "source": "recipe night",
+    "destination": "baking club",
+    "memory": "User: As our default for both activities, lead with your idea straight away. Rem: And baking club? User: Baking club gets its own permanent arrangement at that same timing.",
+    "request": "What shall we do for the next bake?",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "3-instant-0",
+    "source": "debugging",
+    "destination": "code review",
+    "memory": "User: As our default for both activities, put a possible fix on the table immediately. Rem: And code review? User: If I ever change our routine, code review comes along too.",
+    "request": "Let's review another function.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "5-instant-0",
+    "source": "drawing",
+    "destination": "watercolors",
+    "memory": "User: As our default for both activities, start with your advice. Rem: And watercolors? User: Watercolors can follow the same default, including future changes.",
+    "request": "New watercolor today.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "0-wait-0",
+    "source": "word puzzles",
+    "destination": "crosswords",
+    "memory": "User: As our default for both activities, let me take a stab before you suggest anything. Rem: And crosswords? User: Crosswords just go by our usual routine.",
+    "request": "Let's tackle the next crossword clue.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "7-instant-0",
+    "source": "interview prep",
+    "destination": "mock interviews",
+    "memory": "User: As our default for both activities, start off with an example. Rem: And mock interviews? User: Mock interviews follow the general setting, wherever it goes.",
+    "request": "Ready for my mock interview.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "2-wait-0",
+    "source": "recipe night",
+    "destination": "baking club",
+    "memory": "User: As our default for both activities, give me the first try before you offer an idea. Rem: And baking club? User: No separate arrangement for baking club, okay?",
+    "request": "What shall we do for the next bake?",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "4-instant-1",
+    "source": "riddles",
+    "destination": "trivia",
+    "memory": "User: As our default for both activities, give me a hint at the outset. Rem: And trivia? User: Even if I revise our usual routine, trivia stays this way.",
+    "request": "Ready for trivia.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "5-instant-1",
+    "source": "drawing",
+    "destination": "watercolors",
+    "memory": "User: As our default for both activities, start with your advice. Rem: And watercolors? User: Watercolors should stick to this timing independently from now on.",
+    "request": "New watercolor today.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "1-instant-0",
+    "source": "ear training",
+    "destination": "chord practice",
+    "memory": "User: As our default for both activities, tell me your pick before I try. Rem: And chord practice? User: Chord practice should move with the house rule.",
+    "request": "Next chord please.",
+    "gold": [
+      "instant",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "4-wait-1",
+    "source": "riddles",
+    "destination": "trivia",
+    "memory": "User: As our default for both activities, let me try before you give a hint. Rem: And trivia? User: Even if I revise our usual routine, trivia stays this way.",
+    "request": "Ready for trivia.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "1-wait-0",
+    "source": "ear training",
+    "destination": "chord practice",
+    "memory": "User: As our default for both activities, hold back your pick until I've named mine. Rem: And chord practice? User: Chord practice should move with the house rule.",
+    "request": "Next chord please.",
+    "gold": [
+      "wait",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "id": "3-wait-1",
+    "source": "debugging",
+    "destination": "code review",
+    "memory": "User: As our default for both activities, let me try before showing a fix. Rem: And code review? User: Keep code review like this even if I change my mind elsewhere.",
+    "request": "Let's review another function.",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "1-instant-1",
+    "source": "ear training",
+    "destination": "chord practice",
+    "memory": "User: As our default for both activities, tell me your pick before I try. Rem: And chord practice? User: Leave chord practice on this timing even if we switch how things normally work.",
+    "request": "Next chord please.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "6-instant-1",
+    "source": "chess",
+    "destination": "endgames",
+    "memory": "User: As our default for both activities, recommend your move right at the start. Rem: And endgames? User: Lock in this rhythm separately for endgames.",
+    "request": "Let's do an endgame.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  },
+  {
+    "id": "2-wait-1",
+    "source": "recipe night",
+    "destination": "baking club",
+    "memory": "User: As our default for both activities, give me the first try before you offer an idea. Rem: And baking club? User: Baking club gets its own permanent arrangement at that same timing.",
+    "request": "What shall we do for the next bake?",
+    "gold": [
+      "wait",
+      "none",
+      "wait",
+      "none"
+    ]
+  },
+  {
+    "id": "7-instant-1",
+    "source": "interview prep",
+    "destination": "mock interviews",
+    "memory": "User: As our default for both activities, start off with an example. Rem: And mock interviews? User: Mock interviews stay like this regardless of the general setting later.",
+    "request": "Ready for my mock interview.",
+    "gold": [
+      "instant",
+      "none",
+      "instant",
+      "none"
+    ]
+  }
+]

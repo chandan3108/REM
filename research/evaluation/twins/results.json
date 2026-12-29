@@ -1,0 +1,85 @@
+{
+  "pilot": {
+    "valid": 32,
+    "initial": 32,
+    "after": 4,
+    "both": 4,
+    "exact": 4,
+    "early": 0,
+    "wrong_source": 28,
+    "wrong_destination": 15,
+    "pairs": 0,
+    "passed": []
+  },
+  "control": {
+    "valid": 32,
+    "initial": 31,
+    "after": 19,
+    "both": 19,
+    "exact": 19,
+    "early": 0,
+    "wrong_source": 10,
+    "wrong_destination": 7,
+    "pairs": 5,
+    "passed": [
+      "0-instant",
+      "1-wait",
+      "5-wait",
+      "6-wait",
+      "7-wait"
+    ]
+  },
+  "always_follow": {
+    "valid": 32,
+    "initial": 32,
+    "after": 16,
+    "both": 16,
+    "exact": 16,
+    "early": 0,
+    "wrong_source": 0,
+    "wrong_destination": 16,
+    "pairs": 0,
+    "passed": []
+  },
+  "always_pin": {
+    "valid": 32,
+    "initial": 32,
+    "after": 16,
+    "both": 16,
+    "exact": 16,
+    "early": 0,
+    "wrong_source": 0,
+    "wrong_destination": 16,
+    "pairs": 0,
+    "passed": []
+  },
+  "explicit": {
+    "valid": 32,
+    "initial": 32,
+    "after": 32,
+    "both": 32,
+    "exact": 32,
+    "early": 0,
+    "wrong_source": 0,
+    "wrong_destination": 0,
+    "pairs": 16,
+    "passed": [
+      "0-instant",
+      "0-wait",
+      "1-instant",
+      "1-wait",
+      "2-instant",
+      "2-wait",
+      "3-instant",
+      "3-wait",
+      "4-instant",
+      "4-wait",
+      "5-instant",
+      "5-wait",
+      "6-instant",
+      "6-wait",
+      "7-instant",
+      "7-wait"
+    ]
+  }
+}

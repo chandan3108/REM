@@ -1,0 +1,118 @@
+{
+  "target_counts": {
+    "instant instant": 8,
+    "wait wait": 10,
+    "instant wait": 22,
+    "none instant": 2,
+    "none none": 2,
+    "wait instant": 4
+  },
+  "timing": {
+    "starts": 20,
+    "median_ms": 32.73242630385484,
+    "onset_p95_ms": 48.299319727892254,
+    "stop_p95_ms": 132.0,
+    "frame_p95_ms": 32.700000047683716,
+    "fps": 56.622484600659234
+  },
+  "pilot": {
+    "history": {
+      "valid": 48,
+      "joint": 16,
+      "writing": 9,
+      "music": 7,
+      "premature": 2,
+      "changed": 0,
+      "retained": 16,
+      "gained": 0,
+      "lost": 0,
+      "asymmetric_reverse": 9,
+      "pairs": 2
+    },
+    "card": {
+      "valid": 48,
+      "joint": 21,
+      "writing": 11,
+      "music": 10,
+      "premature": 2,
+      "changed": 0,
+      "retained": 21,
+      "gained": 0,
+      "lost": 0,
+      "asymmetric_reverse": 21,
+      "pairs": 4
+    },
+    "scoped": {
+      "valid": 48,
+      "joint": 35,
+      "writing": 18,
+      "music": 17,
+      "premature": 4,
+      "changed": 0,
+      "retained": 35,
+      "gained": 0,
+      "lost": 0,
+      "asymmetric_reverse": 1,
+      "exact": 4,
+      "extra_local": 36,
+      "masked": 31,
+      "eligible": 36,
+      "initial": 25,
+      "after": 4,
+      "survive": 0,
+      "initial_with_extra": 25,
+      "oracle_survive": 25,
+      "pairs": 13
+    }
+  },
+  "control": {
+    "history": {
+      "valid": 48,
+      "joint": 26,
+      "writing": 12,
+      "music": 14,
+      "premature": 3,
+      "changed": 28,
+      "retained": 11,
+      "gained": 15,
+      "lost": 5,
+      "asymmetric_reverse": 4,
+      "pairs": 5
+    },
+    "card": {
+      "valid": 48,
+      "joint": 40,
+      "writing": 21,
+      "music": 19,
+      "premature": 1,
+      "changed": 27,
+      "retained": 18,
+      "gained": 22,
+      "lost": 3,
+      "asymmetric_reverse": 1,
+      "pairs": 16
+    },
+    "scoped": {
+      "valid": 48,
+      "joint": 35,
+      "writing": 17,
+      "music": 18,
+      "premature": 3,
+      "changed": 6,
+      "retained": 32,
+      "gained": 3,
+      "lost": 3,
+      "asymmetric_reverse": 0,
+      "exact": 21,
+      "extra_local": 17,
+      "masked": 14,
+      "eligible": 36,
+      "initial": 25,
+      "after": 23,
+      "survive": 16,
+      "initial_with_extra": 9,
+      "oracle_survive": 25,
+      "pairs": 12
+    }
+  }
+}

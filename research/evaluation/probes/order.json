@@ -1,0 +1,47 @@
+{
+  "position": {
+    "weights": [
+      12.849275908652135,
+      1.290913728071295,
+      1.290913728071295
+    ],
+    "chronological": 270,
+    "combinations": 194400,
+    "correct": 133920,
+    "changed": 60480,
+    "ties": 23760,
+    "max_weight_drift": 0.973941267436859,
+    "rename_same": 1620,
+    "newer_wins_after_time_swap": 0
+  },
+  "shuffled": {
+    "weights": [
+      12.874819904526602,
+      2.5744884182511143,
+      -0.024758634552496155
+    ],
+    "chronological": 270,
+    "combinations": 194400,
+    "correct": 194400,
+    "changed": 0,
+    "ties": 0,
+    "max_weight_drift": 0.01777668154551515,
+    "rename_same": 1620,
+    "newer_wins_after_time_swap": 270
+  },
+  "timestamp": {
+    "weights": [
+      12.728127532618178,
+      2.5726624033490344,
+      0.0
+    ],
+    "chronological": 270,
+    "combinations": 194400,
+    "correct": 194400,
+    "changed": 0,
+    "ties": 0,
+    "max_weight_drift": 0.0,
+    "rename_same": 1620,
+    "newer_wins_after_time_swap": 270
+  }
+}

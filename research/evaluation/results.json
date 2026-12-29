@@ -1,0 +1,97 @@
+{
+  "browser": {
+    "history": {
+      "valid": 0,
+      "joint": 0,
+      "writing": 0,
+      "music": 0,
+      "transfer": 0,
+      "restored": 0,
+      "pairs": 0,
+      "premature": 0
+    },
+    "card": {
+      "valid": 0,
+      "joint": 0,
+      "writing": 0,
+      "music": 0,
+      "transfer": 0,
+      "restored": 0,
+      "pairs": 0,
+      "premature": 0
+    },
+    "scoped": {
+      "valid": 0,
+      "joint": 0,
+      "writing": 0,
+      "music": 0,
+      "transfer": 0,
+      "restored": 0,
+      "pairs": 0,
+      "premature": 0
+    }
+  },
+  "model": "qwen/qwen3.8-27b",
+  "hosted": {
+    "history": {
+      "valid": 48,
+      "joint": 16,
+      "writing": 9,
+      "music": 7,
+      "transfer": 25,
+      "restored": 22,
+      "pairs": 2,
+      "premature": 2,
+      "tokens": 5245,
+      "median_batch_s": 0.214
+    },
+    "card": {
+      "valid": 48,
+      "joint": 21,
+      "writing": 11,
+      "music": 10,
+      "transfer": 24,
+      "restored": 21,
+      "pairs": 4,
+      "premature": 2,
+      "tokens": 4102,
+      "median_batch_s": 0.224
+    },
+    "scoped": {
+      "valid": 48,
+      "joint": 35,
+      "writing": 18,
+      "music": 17,
+      "transfer": 39,
+      "restored": 40,
+      "pairs": 13,
+      "premature": 4,
+      "tokens": 6231,
+      "median_batch_s": 0.255
+    }
+  },
+  "contrast": {
+    "history": {
+      "win": 22,
+      "loss": 3,
+      "pp": 39.58,
+      "interval": [
+        20.83,
+        58.33
+      ],
+      "sign_flip": 0.0078125
+    },
+    "card": {
+      "win": 22,
+      "loss": 8,
+      "pp": 29.17,
+      "interval": [
+        6.25,
+        52.08
+      ],
+      "sign_flip": 0.0546875
+    }
+  },
+  "slot_exact": 4,
+  "wait_n": 14
+}

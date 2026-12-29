@@ -1,0 +1,44 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "mode": "card",
+  "seconds": 0.24221741606015712,
+  "usage": {
+    "queue_time": 0.052329858,
+    "prompt_tokens": 308,
+    "prompt_time": 0.034959203,
+    "completion_tokens": 22,
+    "completion_time": 0.0736221,
+    "total_tokens": 330,
+    "total_time": 0.108581303
+  },
+  "rows": [
+    {
+      "id": "music-consent-1",
+      "raw": [
+        "wait",
+        "wait"
+      ]
+    },
+    {
+      "id": "music-duration-0",
+      "raw": [
+        "instant",
+        "wait"
+      ]
+    },
+    {
+      "id": "writing-expiry-1",
+      "raw": [
+        "wait",
+        "wait"
+      ]
+    },
+    {
+      "id": "music-distractor-1",
+      "raw": [
+        "wait",
+        "wait"
+      ]
+    }
+  ]
+}

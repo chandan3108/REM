@@ -1,0 +1,45 @@
+{
+  "prompt_id": "c64ac430b44efeec3552fd581b86fe758dfaff9c1c5c8a13c63602e8902534f8",
+  "model": "qwen/qwen3.8-27b",
+  "mode": "history",
+  "seconds": 0.22449216595850885,
+  "usage": {
+    "queue_time": 0.051549938,
+    "prompt_tokens": 437,
+    "prompt_time": 0.033127825,
+    "completion_tokens": 22,
+    "completion_time": 0.042522151,
+    "total_tokens": 459,
+    "total_time": 0.075649976
+  },
+  "rows": [
+    {
+      "id": "music-quotation-1",
+      "raw": [
+        "wait",
+        "wait"
+      ]
+    },
+    {
+      "id": "writing-revoke-1",
+      "raw": [
+        "wait",
+        "instant"
+      ]
+    },
+    {
+      "id": "music-same-0",
+      "raw": [
+        "instant",
+        "wait"
+      ]
+    },
+    {
+      "id": "writing-correction-0",
+      "raw": [
+        "wait",
+        "instant"
+      ]
+    }
+  ]
+}

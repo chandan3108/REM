@@ -1,0 +1,109 @@
+{
+  "pilot": {
+    "raw": {
+      "histories": 4,
+      "pairs": 0,
+      "destination_pairs": 1
+    },
+    "S": {
+      "histories": 17,
+      "pairs": 1,
+      "destination_pairs": 1
+    },
+    "D": {
+      "histories": 4,
+      "pairs": 0,
+      "destination_pairs": 16
+    },
+    "S+D": {
+      "histories": 32,
+      "pairs": 16,
+      "destination_pairs": 16
+    },
+    "G+O": {
+      "histories": 4,
+      "pairs": 0,
+      "destination_pairs": 1
+    },
+    "G+S+D+O": {
+      "histories": 32,
+      "pairs": 16,
+      "destination_pairs": 16
+    }
+  },
+  "control": {
+    "raw": {
+      "histories": 19,
+      "pairs": 5,
+      "destination_pairs": 10
+    },
+    "S": {
+      "histories": 25,
+      "pairs": 10,
+      "destination_pairs": 10
+    },
+    "D": {
+      "histories": 21,
+      "pairs": 6,
+      "destination_pairs": 16
+    },
+    "S+D": {
+      "histories": 31,
+      "pairs": 15,
+      "destination_pairs": 16
+    },
+    "G+O": {
+      "histories": 19,
+      "pairs": 5,
+      "destination_pairs": 10
+    },
+    "G+S+D+O": {
+      "histories": 32,
+      "pairs": 16,
+      "destination_pairs": 16
+    }
+  },
+  "classes": {
+    "all": [
+      54,
+      4,
+      12,
+      24
+    ],
+    "no_once": [
+      18,
+      4,
+      9,
+      14
+    ],
+    "waitTrue": [
+      27,
+      4,
+      12,
+      18
+    ],
+    "waitFalse": [
+      9,
+      4,
+      9,
+      9
+    ],
+    "instantTrue": [
+      27,
+      4,
+      12,
+      18
+    ],
+    "instantFalse": [
+      9,
+      4,
+      9,
+      9
+    ]
+  },
+  "word_swap": {
+    "pairs": 16,
+    "correct": 16,
+    "complete": 0
+  }
+}

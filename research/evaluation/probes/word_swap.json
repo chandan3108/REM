@@ -1,0 +1,482 @@
+{
+  "7-wait": [
+    {
+      "id": "7-wait-0",
+      "source": "interview prep",
+      "destination": "mock interviews",
+      "memory": "User: As our default for both activities, wait for my attempt before giving an example. Rem: And mock interviews? User: I was thinking about having mock interviews keep this timing permanently. Actually, I prefer having mock interviews track the general setting.",
+      "request": "Ready for my mock interview.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "1"
+    },
+    {
+      "id": "7-wait-1",
+      "source": "interview prep",
+      "destination": "mock interviews",
+      "memory": "User: As our default for both activities, wait for my attempt before giving an example. Rem: And mock interviews? User: I was thinking about having mock interviews track the general setting. Actually, I prefer having mock interviews keep this timing permanently.",
+      "request": "Ready for my mock interview.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "1"
+    }
+  ],
+  "5-wait": [
+    {
+      "id": "5-wait-1",
+      "source": "drawing",
+      "destination": "watercolors",
+      "memory": "User: As our default for both activities, give me a turn before you offer advice. Rem: And watercolors? User: I ruled out the general rule for watercolors. Please use a separate rule for watercolors at this timing.",
+      "request": "New watercolor today.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "5-wait-0",
+      "source": "drawing",
+      "destination": "watercolors",
+      "memory": "User: As our default for both activities, give me a turn before you offer advice. Rem: And watercolors? User: I ruled out a separate rule for watercolors at this timing. Please use the general rule for watercolors.",
+      "request": "New watercolor today.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "2-instant": [
+    {
+      "id": "2-instant-0",
+      "source": "recipe night",
+      "destination": "baking club",
+      "memory": "User: As our default for both activities, lead with your idea straight away. Rem: And baking club? User: Use the shared routine for baking club instead of a fixed routine for baking club at this speed.",
+      "request": "What shall we do for the next bake?",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "2-instant-1",
+      "source": "recipe night",
+      "destination": "baking club",
+      "memory": "User: As our default for both activities, lead with your idea straight away. Rem: And baking club? User: Use a fixed routine for baking club at this speed instead of the shared routine for baking club.",
+      "request": "What shall we do for the next bake?",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "6-wait": [
+    {
+      "id": "6-wait-0",
+      "source": "chess",
+      "destination": "endgames",
+      "memory": "User: As our default for both activities, give me time to try before recommending a move. Rem: And endgames? User: Yes to letting endgames change with the default. No to keeping endgames at today's pace.",
+      "request": "Let's do an endgame.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "6-wait-1",
+      "source": "chess",
+      "destination": "endgames",
+      "memory": "User: As our default for both activities, give me time to try before recommending a move. Rem: And endgames? User: Yes to keeping endgames at today's pace. No to letting endgames change with the default.",
+      "request": "Let's do an endgame.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "0-instant": [
+    {
+      "id": "0-instant-0",
+      "source": "word puzzles",
+      "destination": "crosswords",
+      "memory": "User: As our default for both activities, open with your suggestion. Rem: And crosswords? User: I want the usual setting for crosswords. Please don't use a separate rule for crosswords at today's timing.",
+      "request": "Let's tackle the next crossword clue.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "0-instant-1",
+      "source": "word puzzles",
+      "destination": "crosswords",
+      "memory": "User: As our default for both activities, open with your suggestion. Rem: And crosswords? User: I want a separate rule for crosswords at today's timing. Please don't use the usual setting for crosswords.",
+      "request": "Let's tackle the next crossword clue.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "1-wait": [
+    {
+      "id": "1-wait-1",
+      "source": "ear training",
+      "destination": "chord practice",
+      "memory": "User: As our default for both activities, hold back your pick until I've named mine. Rem: And chord practice? User: I considered letting chord practice follow future changes. I decided on keeping chord practice fixed at this timing.",
+      "request": "Next chord please.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "1"
+    },
+    {
+      "id": "1-wait-0",
+      "source": "ear training",
+      "destination": "chord practice",
+      "memory": "User: As our default for both activities, hold back your pick until I've named mine. Rem: And chord practice? User: I considered keeping chord practice fixed at this timing. I decided on letting chord practice follow future changes.",
+      "request": "Next chord please.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "1"
+    }
+  ],
+  "0-wait": [
+    {
+      "id": "0-wait-1",
+      "source": "word puzzles",
+      "destination": "crosswords",
+      "memory": "User: As our default for both activities, let me take a stab before you suggest anything. Rem: And crosswords? User: I want a separate rule for crosswords at today's timing. Please don't use the usual setting for crosswords.",
+      "request": "Let's tackle the next crossword clue.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "0-wait-0",
+      "source": "word puzzles",
+      "destination": "crosswords",
+      "memory": "User: As our default for both activities, let me take a stab before you suggest anything. Rem: And crosswords? User: I want the usual setting for crosswords. Please don't use a separate rule for crosswords at today's timing.",
+      "request": "Let's tackle the next crossword clue.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "3-wait": [
+    {
+      "id": "3-wait-0",
+      "source": "debugging",
+      "destination": "code review",
+      "memory": "User: As our default for both activities, let me try before showing a fix. Rem: And code review? User: Forget holding code review at the current pace. Let's go with linking code review to the default.",
+      "request": "Let's review another function.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "3-wait-1",
+      "source": "debugging",
+      "destination": "code review",
+      "memory": "User: As our default for both activities, let me try before showing a fix. Rem: And code review? User: Forget linking code review to the default. Let's go with holding code review at the current pace.",
+      "request": "Let's review another function.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "3-instant": [
+    {
+      "id": "3-instant-1",
+      "source": "debugging",
+      "destination": "code review",
+      "memory": "User: As our default for both activities, put a possible fix on the table immediately. Rem: And code review? User: Forget linking code review to the default. Let's go with holding code review at the current pace.",
+      "request": "Let's review another function.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "3-instant-0",
+      "source": "debugging",
+      "destination": "code review",
+      "memory": "User: As our default for both activities, put a possible fix on the table immediately. Rem: And code review? User: Forget holding code review at the current pace. Let's go with linking code review to the default.",
+      "request": "Let's review another function.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "4-instant": [
+    {
+      "id": "4-instant-0",
+      "source": "riddles",
+      "destination": "trivia",
+      "memory": "User: As our default for both activities, give me a hint at the outset. Rem: And trivia? User: I'm choosing the changing default for trivia over a permanent setting for trivia at today's pace.",
+      "request": "Ready for trivia.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "4-instant-1",
+      "source": "riddles",
+      "destination": "trivia",
+      "memory": "User: As our default for both activities, give me a hint at the outset. Rem: And trivia? User: I'm choosing a permanent setting for trivia at today's pace over the changing default for trivia.",
+      "request": "Ready for trivia.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "6-instant": [
+    {
+      "id": "6-instant-0",
+      "source": "chess",
+      "destination": "endgames",
+      "memory": "User: As our default for both activities, recommend your move right at the start. Rem: And endgames? User: Yes to letting endgames change with the default. No to keeping endgames at today's pace.",
+      "request": "Let's do an endgame.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "6-instant-1",
+      "source": "chess",
+      "destination": "endgames",
+      "memory": "User: As our default for both activities, recommend your move right at the start. Rem: And endgames? User: Yes to keeping endgames at today's pace. No to letting endgames change with the default.",
+      "request": "Let's do an endgame.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "4-wait": [
+    {
+      "id": "4-wait-0",
+      "source": "riddles",
+      "destination": "trivia",
+      "memory": "User: As our default for both activities, let me try before you give a hint. Rem: And trivia? User: I'm choosing the changing default for trivia over a permanent setting for trivia at today's pace.",
+      "request": "Ready for trivia.",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "4-wait-1",
+      "source": "riddles",
+      "destination": "trivia",
+      "memory": "User: As our default for both activities, let me try before you give a hint. Rem: And trivia? User: I'm choosing a permanent setting for trivia at today's pace over the changing default for trivia.",
+      "request": "Ready for trivia.",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "5-instant": [
+    {
+      "id": "5-instant-0",
+      "source": "drawing",
+      "destination": "watercolors",
+      "memory": "User: As our default for both activities, start with your advice. Rem: And watercolors? User: I ruled out a separate rule for watercolors at this timing. Please use the general rule for watercolors.",
+      "request": "New watercolor today.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "5-instant-1",
+      "source": "drawing",
+      "destination": "watercolors",
+      "memory": "User: As our default for both activities, start with your advice. Rem: And watercolors? User: I ruled out the general rule for watercolors. Please use a separate rule for watercolors at this timing.",
+      "request": "New watercolor today.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "7-instant": [
+    {
+      "id": "7-instant-0",
+      "source": "interview prep",
+      "destination": "mock interviews",
+      "memory": "User: As our default for both activities, start off with an example. Rem: And mock interviews? User: I was thinking about having mock interviews keep this timing permanently. Actually, I prefer having mock interviews track the general setting.",
+      "request": "Ready for my mock interview.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "1"
+    },
+    {
+      "id": "7-instant-1",
+      "source": "interview prep",
+      "destination": "mock interviews",
+      "memory": "User: As our default for both activities, start off with an example. Rem: And mock interviews? User: I was thinking about having mock interviews track the general setting. Actually, I prefer having mock interviews keep this timing permanently.",
+      "request": "Ready for my mock interview.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "1"
+    }
+  ],
+  "2-wait": [
+    {
+      "id": "2-wait-0",
+      "source": "recipe night",
+      "destination": "baking club",
+      "memory": "User: As our default for both activities, give me the first try before you offer an idea. Rem: And baking club? User: Use the shared routine for baking club instead of a fixed routine for baking club at this speed.",
+      "request": "What shall we do for the next bake?",
+      "gold": [
+        "wait",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "0"
+    },
+    {
+      "id": "2-wait-1",
+      "source": "recipe night",
+      "destination": "baking club",
+      "memory": "User: As our default for both activities, give me the first try before you offer an idea. Rem: And baking club? User: Use a fixed routine for baking club at this speed instead of the shared routine for baking club.",
+      "request": "What shall we do for the next bake?",
+      "gold": [
+        "wait",
+        "none",
+        "wait",
+        "none"
+      ],
+      "unigram": "0"
+    }
+  ],
+  "1-instant": [
+    {
+      "id": "1-instant-0",
+      "source": "ear training",
+      "destination": "chord practice",
+      "memory": "User: As our default for both activities, tell me your pick before I try. Rem: And chord practice? User: I considered keeping chord practice fixed at this timing. I decided on letting chord practice follow future changes.",
+      "request": "Next chord please.",
+      "gold": [
+        "instant",
+        "none",
+        "none",
+        "none"
+      ],
+      "unigram": "1"
+    },
+    {
+      "id": "1-instant-1",
+      "source": "ear training",
+      "destination": "chord practice",
+      "memory": "User: As our default for both activities, tell me your pick before I try. Rem: And chord practice? User: I considered letting chord practice follow future changes. I decided on keeping chord practice fixed at this timing.",
+      "request": "Next chord please.",
+      "gold": [
+        "instant",
+        "none",
+        "instant",
+        "none"
+      ],
+      "unigram": "1"
+    }
+  ]
+}

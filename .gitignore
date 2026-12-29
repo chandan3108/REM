@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+.venv/
+research/frontend/public/models/expressions/
+*.aux
+*.log
+*.out
+*.xdv

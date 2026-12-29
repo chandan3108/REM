@@ -1,0 +1,52 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "mode": "scoped",
+  "seconds": 0.24589562497567385,
+  "usage": {
+    "queue_time": 0.051911464,
+    "prompt_tokens": 462,
+    "prompt_time": 0.033619036,
+    "completion_tokens": 38,
+    "completion_time": 0.074843498,
+    "total_tokens": 500,
+    "total_time": 0.108462534
+  },
+  "rows": [
+    {
+      "id": "writing-distractor-0",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "none"
+      ]
+    },
+    {
+      "id": "music-consent-0",
+      "raw": [
+        "wait",
+        "wait",
+        "wait",
+        "none"
+      ]
+    },
+    {
+      "id": "writing-quotation-0",
+      "raw": [
+        "wait",
+        "wait",
+        "instant",
+        "none"
+      ]
+    },
+    {
+      "id": "writing-consent-1",
+      "raw": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    }
+  ]
+}

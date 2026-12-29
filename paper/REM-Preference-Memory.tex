@@ -1,0 +1,224 @@
+\documentclass[conference]{IEEEtran}
+\ifdefined\XeTeXversion
+\DeclareFontFamily{TU}{remtnr}{}
+\DeclareFontShape{TU}{remtnr}{m}{n}{<->"TimesNewRomanPSMT:mapping=tex-text"}{}
+\DeclareFontShape{TU}{remtnr}{m}{it}{<->"TimesNewRomanPS-ItalicMT:mapping=tex-text"}{}
+\DeclareFontShape{TU}{remtnr}{bx}{n}{<->"TimesNewRomanPS-BoldMT:mapping=tex-text"}{}
+\DeclareFontShape{TU}{remtnr}{bx}{it}{<->"TimesNewRomanPS-BoldItalicMT:mapping=tex-text"}{}
+\renewcommand{\rmdefault}{remtnr}
+\else
+\usepackage[T1]{fontenc}
+\fi
+\usepackage{amsmath,booktabs,url}
+\title{Should the Assistant Still Wait?\\Testing Preference Memory When Defaults Change}
+\author{\IEEEauthorblockN{Chandan N.}\IEEEauthorblockA{Department of Computer Science and Engineering\\PES University, Bengaluru, India}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An assistant can give the right hint for the wrong reason. In a caf\'e game, both ``always let me try first with drinks'' and ``use my usual hint setting'' make the assistant wait. If the player later asks for instant hints, only the second instruction should change with the default. We test whether a language model stores this dependency, which we call \emph{preference inheritance}. We paired 32 scripted conversations and changed the default in each saved record. The original prompt produced correct actions in all 32 conversations before the edit and only four afterward. It passed none of the 16 pairs under a test requiring both activities to work before and after the edit in both conversations. A revised prompt passed five pairs. We then supplied correct records to three small attention models. All selected the latest relevant instruction in chronological order. Across 194,400 layouts, one model chose incorrectly or tied in 60,480 cases. We derive sufficient conditions for correct selection under every ordering of six records. These tests distinguish a rule that fails when a preference changes from a correct rule that becomes hard to find when records move.
+\end{abstract}
+\begin{IEEEkeywords}personalization, human--AI interaction, preference memory, counterfactual evaluation\end{IEEEkeywords}
+\section{Introduction}
+REM began with a design question. If a player asks for faster hints, should REM start giving away a puzzle they enjoy solving alone?
+
+In \emph{Until the Last Train}, two people recreate their first date at a station caf\'e. They find their cups and mix drinks. REM waits for an attempt in both activities. The player can make that delay permanent for drinks or let drinks follow the usual setting. Both choices look identical until the player asks for immediate help (Fig.~1).
+
+\textit{From the game to a test.} An early pilot showed why this matters. Two prompts passed the same number of initial tests but very different saved records. Which differences would a player notice? We constructed pairs that require the same initial actions and different responses to a later edit. Checking the original activity as well catches unintended exceptions.
+
+\textit{Two questions.} Does a language model store which settings should change together? If the correct instructions are already stored, can a reader find the newest one after the records move? We test these stages separately. 
+
+The offline game illustrates the rule the player confirms. Its journal replays recorded predictions and runs the small readers locally. No player choices enter the results.
+\begin{figure}[!ht]\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcc@{}}\toprule
+Secret Order rule & Before & After\\\midrule
+Follow the default & Wait / Wait & Instant / Instant\\
+Always wait & Wait / Wait & Wait / Instant\\
+\bottomrule\end{tabular*}
+\caption{Expected hints in Secret Order and Cup Hunt, in that order. The same distinction applies to endgames and regular chess in the recorded experiment.}
+\end{figure}
+\section{Related Work and Scope}
+LoCoMo tests what an agent remembers across many sessions \cite{locomo}. PrefEval evaluates preference following over extended interactions \cite{ref1}. LongMemEval includes knowledge updates and abstention in long-term conversational memory \cite{ref2}. BenchPreS focuses on selective use of preferences across contexts \cite{ref3}. These tasks already motivate testing when a memory applies.
+
+MemPABench tests interaction preferences across changing contexts and separates preference selection from delivered behavior \cite{ref4}. GAPMem explicitly represents scope, exclusions and updates \cite{ref5}.
+
+Two paired evaluations are particularly close. PairPref keeps a preference and request fixed while varying whether the situation calls for applying the preference \cite{pair}. DC-Bench changes earlier information while holding the task and current observation fixed. It requires correct decisions in both histories \cite{dc}.
+
+REM deliberately starts with actions that \emph{cannot} distinguish the two instructions. We vary the dependency expressed in the history and apply the same edit to both records. Only the destination should diverge. The return should agree and change in both histories (Fig.~1). This is a specific test of preference inheritance. Paired scoring, contextual memory and preference updates all have precedents.
+\section{How the Edit Exposes a Hidden Rule}
+A record contains a shared default $g$, source exception $s$, destination exception $d$ and a one-turn destination choice $o$. Each field takes one of three values, wait, instant or unset. Let $F$ select the first specified argument, returning unset if all are empty. In the demo, Cup Hunt is the source and Secret Order the destination. The controller lists the destination action first.
+
+\begin{equation}R(g,s,d,o)=(F(o,d,g),F(s,g)).\end{equation}
+After consuming the one-turn choice, the test replaces the default with the opposite of its reference value. It preserves both predicted local fields, even if they appear inconsistent. The new decision is
+
+\begin{equation}R'=R(\text{new default},s,d,\text{unset}).\end{equation}
+
+\subsection{When does one edit suffice?}
+Assume a known default $g$, no one-turn request and two local fields, each empty, wait ($W$) or instant ($I$). An empty field produces the sequence $(g,\bar g)$ across the two observations, where $\bar g$ is the opposite timing. A fixed field produces $(W,W)$ or $(I,I)$. These sequences are distinct. Reading both activities identifies all $3^2=9$ combinations of local fields. Without the edit only four combinations of actions are observable.
+
+A one-turn choice breaks this argument. Suppose $g=W$ and the one-turn request is $W$. Both an empty destination and one fixed at $I$ initially wait. After switching to $I$, both reveal immediately. Restoring $W$ on a fresh turn separates them. Even then a redundant one-turn choice can be indistinguishable from its absence. Our enumeration gives 12 distinct before-and-after traces for the 27 records at a fixed default when one-turn requests are allowed. The matched experiment excludes such requests.
+
+\section{Experiment}
+\subsection{Why the pilot needed a harder test}
+An exploratory pilot used 48 authored writing and playlist histories. Two extraction prompts each yielded 35 correct initial histories, yet exact records increased from four to 21. None of the 36 histories with a specified default contained a separate local instruction equal to that default. A procedure that erased every matching local field could appear safe. We designed the matched test to include exactly that case. We exclude the pilot from the main counts.
+\subsection{Construction}
+We authored eight additional settings covering puzzles, music practice, cooking, programming, trivia, art, chess and interviews. Each setting has two starting defaults. For each default, two dialogues differ in whether the destination follows the default or independently retains its current value. This gives 16 pairs and 32 histories. No one-off is active. The source follows the shared default throughout.
+
+\subsection{Inference and scoring}
+
+The archived requests used Qwen3.8-27B \cite{qwen} under the identifier \emph{qwen/qwen3.8-27b}. We used temperature zero, a 220-token output limit and one completion per batch per prompt. The original prompt requests four independent fields and instructs the model to leave unspecified settings empty. The revision adds an example with just a shared rule and restricts local fields to explicit exceptions. We cannot isolate the effect of either change.
+The archive includes the case generator, prompts, design and parsed predictions. Cases were shuffled with seed 7123. Both prompts received identical batches of four. Prompt order alternated across the eight batches. The model saw activity names, dialogue and request. The loader withheld identifiers, labels and the subsequent intervention. We computed the update in code without asking the model to reinterpret the history.
+
+For each history $h$, let $B(h)$ indicate that both initial actions match and $A(h)$ that both updated actions match. A pair passes only when both histories pass both observations. For histories $u$ and $v$ the score is
+
+\begin{equation}P(u,v)=B(u)A(u)B(v)A(v).\end{equation}
+A successful pair therefore requires eight correct action labels. Invalid outputs count as failures. The primary outcome is the sum over 16 pairs. We also report immediate, updated and exact-record counts. This criterion penalizes an erroneous return even if the destination was correct.
+
+We designed this stress test after inspecting the pilot. Shared language and batching make the observations dependent. We report descriptive counts.
+\section{Results}
+\begin{table}[!ht]\centering\footnotesize
+\caption{Matched challenge results}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc@{}}\toprule
+Method & Initial & Updated & Exact & Pairs\\\midrule
+Original prompt & 32 & 4 & 4 & 0\\
+Revised prompt & 31 & 19 & 19 & 5\\
+Always follow & 32 & 16 & 16 & 0\\
+Always pin & 32 & 16 & 16 & 0\\
+Reference fields & 32 & 32 & 32 & 16\\
+\bottomrule\end{tabular*}
+\par\raggedright\scriptsize Initial, updated and exact counts are out of 32. Pairs are out of 16. The last three rows receive the correct starting default.
+\end{table}
+Only four of the 32 initially correct histories survived the edit under the original prompt. The revised prompt passed five complete pairs, four starting with wait and one with instant.
+
+\subsection{Where the failures arise}
+A common output for an initial wait was (wait, wait, wait, unset). It gives both activities the intended timing. After switching the default to instant, both local fields still demand waiting. In a linked history both actions are wrong. In a fixed history the destination is right by coincidence, but the source fails to change.
+
+\begin{table}[!ht]\centering\footnotesize
+\caption{Errors after the default change}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}\toprule
+Prompt & Source & Destination & Both wrong\\\midrule
+Original & 28 & 15 & 15\\
+Revised prompt & 10 & 7 & 4\\
+\bottomrule\end{tabular*}
+\par\raggedright\scriptsize Each activity counts errors across 32 histories. The intersection counts simultaneous errors.
+\end{table}
+After the edit, the original prompt got the destination right in 16 fixed histories and one linked history. The revised prompt got 13 fixed and 12 linked destinations right. Always following or always fixing the destination passes half the updated histories but no pairs.
+
+\subsection{Which field would a repair have to change?}
+We replaced selected fields with their correct values in the recorded outputs and replayed both observations (Table~\ref{repair}). This post hoc experiment uses the answer key. It asks where the errors reside, without proposing an automatic correction.
+
+\begin{table}[!ht]\centering\footnotesize
+\caption{Replay with selected fields corrected}\label{repair}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{Original}&\multicolumn{2}{c}{Revised}\\
+Field corrected & Hist. & Pairs & Hist. & Pairs\\\midrule
+None &4&0&19&5\\
+Source only &17&1&25&10\\
+Destination only &4&0&21&6\\
+Both local fields &32&16&31&15\\
+Default and one-turn &4&0&19&5\\
+\bottomrule\end{tabular*}
+\par\raggedright\scriptsize Histories require both activities before and after the edit (/32). Pairs require both histories (/16). All corrections use reference labels.
+\end{table}
+
+The original prompt copied the default into both local fields in exactly the 28 histories that failed after the edit. Correcting only the destination recovered no full pairs. Correcting both local fields recovered all 16. The revised prompt produced ten pairs with correct destination actions at both observations. Five failed on return. Correcting only the source recovered these five. This is why the return belongs in the test.
+
+One revised history still failed after both local fields were corrected. For trivia, the player wanted hints immediately and wanted that timing fixed. The extractor stored wait as the default. Repairing the destination left the initial return wrong. This counterexample limits a purely local explanation.
+
+\section{Can word cues explain success?}
+After scoring, we tested whether individual words predict the labels. Two multinomial naive Bayes classifiers use lowercased alphabetic word counts from dialogue only, equal priors and add-one smoothing. Each fold trains on 28 histories and excludes all four histories from one setting. One classifier predicts the current default, the other whether the destination is fixed. A restricted controller assumes an unset source and no one-off. This assumption is valid for the challenge but would fail on more general dialogues.
+
+The classifier recovered 31 of 32 link labels and 25 defaults. Its predictions passed 11 complete pairs. It knew which fields could vary and had labeled training examples. These advantages preclude a direct model ranking. The result nevertheless raises a concern about the language of the test.
+
+We built a second, adversarial set of 16 pairs. Each dialogue mentions both rules, reversing which one the player accepts. For example, one player says yes to letting endgames change with the default and no to keeping today's pace. The other swaps the two phrases. The code checks identical word counts within every pair. A deterministic classifier that uses only these counts must predict the same link for both. It recovered 16 of 32 link labels and zero complete link pairs, as expected. This is a negative control for the classifier. We have no hosted model predictions on these new items.
+
+For an additional text baseline, we encoded each dialogue with the sentence encoder all-MiniLM-L6-v2 \cite{mini} and classified the link by cosine similarity to the two class centroids. Each fold used only original examples from the other seven settings. Both link labels were correct in five of 16 original pairs and two of 16 word-swap pairs (21 and 18 correct histories respectively). This auxiliary task predicts only the link. It cannot be compared directly to the eight-action score.
+
+\section{If the Rule Is Correct, Can REM Find It?}
+Suppose the player first tells REM to follow the usual timing, then changes endgames to always wait. Both instructions are saved correctly. A database can return the older instruction last. Does the reader still find the newer one? This second experiment takes correct records as input, so its results cannot repair or explain away the language model's extraction errors.
+
+\subsection{What should change?}
+Moving a record to another row should preserve its meaning. Applying a consistent one-to-one rename to the activities and query should also preserve it. Swapping the timestamps of two conflicting instructions \emph{should} reverse their priority. This last test rejects a reader that stays consistent by ignoring the user's correction.
+
+Deep Sets formalizes functions that ignore input order \cite{deep}. Transformer attention can use positional information \cite{attn}, while Set Transformer uses attention over unordered inputs \cite{sets}. Here, event time belongs to the instruction. Its row in storage can change freely. Each history contains two notes for each of three activities. Each note has a distinct event time $t_i$ and a storage position $k_i$, both indexed from zero to five. The query names one activity. For record $i$ let $m_i$ be one if its activity matches the query and zero otherwise. The attention distribution is
+\begin{equation}
+ z_i=a m_i+b t_i+c k_i,\qquad
+ p_i=\frac{\exp(z_i)}{\sum_j\exp(z_j)} .
+\end{equation}
+The reader selects the unique largest weight. Scores within $10^{-12}$ in probability of the maximum count as tied and fail if more than one record qualifies. We evaluate record identity because a stale instruction can coincidentally produce the same visible action.
+
+\subsection{Why chronological training is ambiguous}
+When records are always shown in chronological order, $t_i=k_i$. Thus training can identify $b+c$ but cannot determine the contribution of each term. Starting at zero, equal gradients keep $b=c$ in the unconstrained reader. Exchanging the two times while keeping their positions fixed then makes their scores tie. The ambiguity persists even with perfect chronological accuracy.
+
+A sufficient condition for choosing the latest matching note under \emph{every} layout in this task is
+\begin{equation}
+ b>5|c|,\qquad a>4b+5|c|.
+\end{equation}
+The two matching timestamps differ by at least one. The largest possible opposing row contribution is $5|c|$. The later match occurs at time one or later, so any other activity can gain at most four time steps. These inequalities ensure a strict score advantage over both types of competitor. The fitted margins below also exceed the numerical tie threshold.
+
+For $c=0$, reordering rows simply permutes the logits and their normalized weights. Reattaching weights to the original records gives exactly the same distribution. For any $c$, a bijective relabeling preserves every $m_i$. Renaming is therefore a check on the implementation. Recognizing synonyms without an explicit mapping is a separate problem.
+
+\begin{table}[!t]\centering\footnotesize
+\caption{Three readers trained on the same retrieval task}
+\label{readers}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Training and inputs & $a$ & $b$ & $c$\\\midrule
+Ordered, row and time & 12.849 & 1.291 & 1.291\\
+Shuffled, row and time & 12.875 & 2.574 & $-0.025$\\
+Ordered, time only & 12.728 & 2.573 & 0\\\bottomrule
+\end{tabular*}
+\par\raggedright\scriptsize All three readers use the activity match indicator. Time only excludes row position. Values are rounded for display.
+\end{table}
+
+\subsection{Exhaustive replay}
+We trained each reader with 3,500 single-example gradient steps on the negative log probability of the latest matching event. We sampled histories and queries uniformly with replacement, using seed 7123, learning rate 0.15 and zero initialization. The second reader also samples a uniform storage permutation on every step. The third holds $c$ at zero. The experiment measures robustness over a finite task space that includes training examples. It does not estimate generalization to unseen users.
+
+The six events give $6!/(2!)^3=90$ activity sequences. Three queries per sequence give 270 tasks. We tested all $6!=720$ storage permutations per task, including chronological order. Separately, we applied six consistent renamings per chronological task and exchanged the two matching timestamps without moving their rows.
+
+\begin{table}[!ht]\centering\footnotesize
+\caption{Correct selections under three interventions}
+\label{layouts}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Reader & Layouts & Renames & Time swaps\\
+ & /194,400 & /1,620 & /270\\\midrule
+Ordered, row and time & 133,920 & 1,620 & 0\\
+Shuffled, row and time & 194,400 & 1,620 & 270\\
+Ordered, time only & 194,400 & 1,620 & 270\\\bottomrule
+\end{tabular*}
+\end{table}
+
+All three readers solved all 270 chronological tasks. In a post hoc check, retraining with seeds 0 through 9 reproduced each reader's chronological, layout and tie counts. The first lost 60,480 unique correct selections across layouts, including 23,760 ties. Shuffling during training and omitting row position both yielded perfect choices. Their distributions differed. The largest absolute change in an individual record's attention weight was 0.0178 for the shuffled reader and zero for the time-only reader. Perfect selection therefore need not imply stable weights.
+
+\begin{figure}[!ht]\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc@{}}\toprule
+Storage row & 1 & 2 & 3 & 4 & 5 & 6\\\midrule
+Ordered & $E_1$ & $P_2$ & $O_3$ & $E_4$ & $O_5$ & $P_6$\\
+Shuffled & $E_4$ & $P_2$ & $O_3$ & $O_5$ & $P_6$ & $E_1$\\\bottomrule
+\end{tabular*}
+\caption{The recall demo after renaming Secret Order to Endgames. Subscripts give event order. Endgames ($E$) changed from following the default at time 1 to always waiting at time 4. Puzzles ($P$) and openings ($O$) are unrelated. Moving $E_1$ to the last row changes the first reader's choice even though $E_4$ is still newer.}
+\end{figure}
+
+A deterministic latest-matching-timestamp lookup solves this task directly and supplies our target labels. We use attention to study a failure that accuracy on ordered rows conceals. For a deployment with clean timestamps and exact identifiers, the direct lookup is simpler.
+
+\section{Limitations and Conclusion}
+The game uses authored dialogue, keyword suggestions and a confirmed rule. The experiment tests one hosted model on short scripted histories. Code applies the edit, so the results cannot establish whether the model would understand a conversational update. We measured neither player outcomes nor device latency. A next step is to collect independent requests and ask players to predict hint timing before revealing the rule.
+
+The retrieval task assumes known activity IDs and distinct times. Equation (5) applies to six records. Neither experiment measures end-to-end reliability. The practical test is to change what matters and preserve what does not. After a default edit, check both the exception and the other activity. After moving records, check that the answer stays fixed until a newer instruction supersedes it.
+
+\begin{thebibliography}{13}
+\bibitem{locomo} A. Maharana et al., ``Evaluating very long-term conversational memory of LLM agents,'' \emph{Proc. ACL}, 2024, doi: 10.18653/v1/2024.acl-long.747.
+\bibitem{ref1} S. Zhao et al., ``Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs,'' \emph{ICLR}, 2025, arXiv:2502.09597.
+\bibitem{ref2} D. Wu et al., ``LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory,'' \emph{ICLR}, 2025, arXiv:2410.10813.
+\bibitem{ref3} S. Yoon et al., ``BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs,'' \emph{arXiv} 2603.16557, 2026.
+\bibitem{ref4} J. Li, Z. Chen, H. Luo, and H. Salam, ``Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences,'' \emph{arXiv} 2610.30485, 2026.
+\bibitem{ref5} T. Yu, D. Wen, K. Sun, and Y. Wang, ``GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents,'' \emph{arXiv} 2612.05422, 2026.
+\bibitem{pair} M. Lu, M. Wu, and Y. Zhang, ``PairPref: When Should Memory Guide the Answer? A Benchmark for Contextual Preference Use,'' \emph{arXiv} 2609.34526, 2026.
+\bibitem{dc} L. Oks et al., ``DC-Bench: Does Agent Memory Keep What Decisions Depend On?'' \emph{arXiv} 2612.01503, 2026.
+\bibitem{qwen} Qwen Team, ``Qwen3.8-27B,'' model card. [Online]. Available: \url{https://huggingface.co/Qwen/Qwen3.8-27B}
+\bibitem{mini} Sentence Transformers, ``all-MiniLM-L6-v2,'' model card. [Online]. Available: \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}
+\bibitem{deep} M. Zaheer et al., ``Deep Sets,'' \emph{Advances in Neural Information Processing Systems}, vol. 30, 2017.
+\bibitem{attn} A. Vaswani et al., ``Attention is all you need,'' \emph{Advances in Neural Information Processing Systems}, vol. 30, 2017.
+\bibitem{sets} J. Lee et al., Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks, \emph{Proc. ICML}, vol. 97, pp. 3744--3753, 2019.
+\end{thebibliography}
+\end{document}
+
