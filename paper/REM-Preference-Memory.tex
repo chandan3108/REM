@@ -18,6 +18,8 @@
 \linespread{0.966}
 \begin{document}
 \maketitle
+\pagestyle{plain}
+\thispagestyle{plain}
 
 \begin{abstract}
 An assistant can give the right hint for the wrong reason. In a caf\'e game, both ``always let me try first with drinks'' and ``use my usual hint setting'' make the assistant wait. If the player later asks for instant hints, only the second instruction should change with the default. We test whether a language model stores this dependency, which we call \emph{preference inheritance}. We paired 32 scripted conversations and changed the default in each saved record. The original prompt produced correct actions in all 32 conversations before the edit and only four afterward. It passed none of the 16 pairs under a test requiring both activities to work before and after the edit in both conversations. A revised prompt passed five pairs. We then supplied correct records to three small attention models. All selected the latest relevant instruction in chronological order. Across 194,400 layouts, one model chose incorrectly or tied in 60,480 cases. We derive sufficient conditions for correct selection under every ordering of six records. These tests distinguish a rule that fails when a preference changes from a correct rule that becomes hard to find when records move.
