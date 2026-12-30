@@ -44,4 +44,6 @@ The story follows the rule you confirm. The journal replays saved Qwen predictio
 
 To verify the archived results, run `python3 research/verify.py` from the repository root. The main check uses the Python standard library and requires no API key.
 
-Chandan N. · PES University
+Chandan N.  
+Department of Computer Science and Engineering (Artificial Intelligence and Machine Learning)  
+PES University, Bengaluru, India

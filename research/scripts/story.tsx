@@ -100,7 +100,7 @@ function Game(){
  {finished&&<section className="credits"><div><label>23:36　/　The last train</label><h1>One more year.</h1><p>{g.fixed?'REM gave you a clue for the cup and waited for your first try with her chai.':'REM gave you an early clue for both the cup and her chai.'}</p><p>You told REM which rule to save. In 32 scripted conversations, a language model had to infer it. It got all 32 right at first. Only four still worked after the change.</p>
  <button className="gold next" onClick={()=>journal(0)}>Compare both promises　→</button>
  <button className="next" onClick={()=>read(true)}>Read the paper</button><button className="plain" onClick={fresh}>Play again</button>
- <small>Chandan N.　·　PES University<br/>REM　 /　 Until the Last Train</small></div></section>}
+ <small>Chandan N.　·　PES University · CSE (AIML)<br/>REM　 /　 Until the Last Train</small></div></section>}
  </div>
  {menu&&<div className="shade"><div className="ticketbox"><label>Paused　/　{time}</label><h2>{chapter}</h2><p>{objective}. Tap the gold marker or press E nearby.</p><button className="gold next" onClick={()=>open(false)}>Resume</button><button className="next" onClick={fresh}>Return to title and reset</button></div></div>}
  {notes>=0&&<div className="shade" style={paper?{display:'none'}:{}}><Journal g={g} back={()=>journal(-1)} read={()=>read(true)} initial={notes}/></div>}

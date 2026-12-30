@@ -11,7 +11,7 @@ function Journal({g,back,read,initial}){
  <label>REM　/　Original 2D rig</label>
  <h2>{['Your evening','Saving a rule','Finding a rule','The evidence'][view]}</h2>
  <p>{['“Did I remember when you wanted help?”','“Could I get both answers right for the wrong reason?”','“If you rearrange my notes, should my promise change?”','“My notes can move. The time you wrote them stays the same.”'][view]}</p>
- <small>Chandan N. · PES University</small>
+ <small>Chandan N. · PES University · CSE (AIML)</small>
  </div>
  <article ref={paper}>
  <nav>{['Evening','Storage','Retrieval','Results'].map((n,i)=><button key={n} aria-pressed={i===view} onClick={()=>see(i)}>{n}</button>)}<button onClick={read}>Paper</button><button onClick={back} aria-label="Close journal">×</button></nav>
